@@ -23,10 +23,11 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		icon: "material-symbols:article",
 	});
 
-	links.push(LinkPresets.AINews);
-	links.push(LinkPresets.Agents);
-	links.push(LinkPresets.Automation);
-	links.push(LinkPresets.Tutorials);
+	links.push(LinkPresets.HowToGuides);
+	links.push(LinkPresets.ToolReviews);
+	links.push(LinkPresets.MCPIntegrations);
+	links.push(LinkPresets.AIWorkflows);
+	links.push(LinkPresets.AICosts);
 
 	// 提示词库
 	links.push(LinkPresets.Prompts);
@@ -61,6 +62,31 @@ export const LinkPresets: Record<string, NavBarLink> = {
 		name: "AI News",
 		url: "/archive/?category=AI%20News",
 		icon: "material-symbols:newspaper",
+	},
+	HowToGuides: {
+		name: "How-To Guides",
+		url: "/archive/?category=How-To%20Guides",
+		icon: "material-symbols:menu-book",
+	},
+	ToolReviews: {
+		name: "Tool Reviews",
+		url: "/archive/?category=AI%20Tool%20Reviews",
+		icon: "material-symbols:rate-review",
+	},
+	MCPIntegrations: {
+		name: "MCP & Integrations",
+		url: "/archive/?category=MCP%20%26%20Integrations",
+		icon: "material-symbols:hub",
+	},
+	AIWorkflows: {
+		name: "AI Workflows",
+		url: "/archive/?category=AI%20Workflows",
+		icon: "material-symbols:account-tree",
+	},
+	AICosts: {
+		name: "AI Costs",
+		url: "/archive/?category=AI%20Costs%20%26%20Pricing",
+		icon: "material-symbols:payments",
 	},
 	Agents: {
 		name: "Agents",

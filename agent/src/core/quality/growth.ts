@@ -41,7 +41,7 @@ export function scoreContentGap(
   signals: GrowthSignals = growthSignals,
 ): GrowthScore {
   const clusterGap = gap.priority === "P1" ? growthWeights.clusterGap : gap.priority === "P2" ? 20 : 10;
-  const pillarSupport = gap.type === "tutorial" || gap.type === "workflow-recipe"
+  const pillarSupport = ["tutorial", "workflow-recipe", "setup-guide", "use-case-workflow", "cost-guide"].includes(gap.type)
     ? growthWeights.pillarSupport
     : 12;
   const evergreenValue = gap.type === "comparison" || gap.type === "explainer"

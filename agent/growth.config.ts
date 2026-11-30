@@ -24,7 +24,7 @@ export interface GrowthSignals {
   ga4: Ga4Signal[];
 }
 
-export type ContentIntent = "RESEARCH" | "EVALUATION" | "COMMERCIAL_ASSISTANCE";
+export type ContentIntent = "RESEARCH" | "IMPLEMENTATION" | "EVALUATION" | "COMMERCIAL_ASSISTANCE";
 export type AffiliateOpportunity = "none" | "possible" | "strong";
 
 export interface TopicCluster {
@@ -49,10 +49,17 @@ export const topicClusters: TopicCluster[] = [
   { id: "api-cost", name: "AI API Cost & Usage", scope: ["token pricing", "caching", "batching", "context optimization", "provider trade-offs"], preferredCategories: ["tutorials", "automation"] },
   { id: "agent-architecture", name: "Agent Architecture & Memory", scope: ["memory", "planning", "tool use", "orchestration", "multi-agent systems", "state management"], preferredCategories: ["agents", "tutorials"] },
   { id: "evaluation-observability", name: "Evaluation & Observability", scope: ["evals", "tracing", "prompt testing", "monitoring", "hallucination measurement", "regression testing"], preferredCategories: ["agents", "automation", "tutorials"] },
+  { id: "ai-tool-reviews", name: "AI Tool Reviews & Setup", scope: ["ChatGPT apps", "AI extensions", "video tools", "image tools", "voice tools", "capabilities", "limits", "permissions", "alternatives"], preferredCategories: ["tool-reviews", "how-to"] },
+  { id: "mcp-servers", name: "MCP Servers & Integrations", scope: ["MCP installation", "local vs remote servers", "authentication", "permissions", "GitHub", "filesystem", "browser tools", "safe tool use"], preferredCategories: ["mcp-integrations", "how-to"] },
+  { id: "ai-video-production", name: "AI Video Production", scope: ["script to video", "shot planning", "image-to-video", "voiceover", "editing", "continuity", "publishing"], preferredCategories: ["ai-workflows", "tool-reviews"] },
+  { id: "youtube-creator-systems", name: "YouTube Creator Workflows", scope: ["channel planning", "children's content", "research", "scripts", "thumbnails", "voice", "editing", "audience settings", "AI disclosure"], preferredCategories: ["ai-workflows", "tool-reviews"] },
+  { id: "ai-cost-planning", name: "AI Costs & Budgeting", scope: ["input tokens", "output tokens", "API pricing", "subscriptions", "credits", "generation units", "monthly budget", "usage scenarios"], preferredCategories: ["ai-costs", "tool-reviews"] },
+  { id: "ai-app-building", name: "Building Apps & Games with AI", scope: ["coding agents", "app builders", "game prototypes", "requirements", "testing", "deployment", "security"], preferredCategories: ["ai-workflows", "how-to"] },
 ];
 
 export const contentIntents: Record<ContentIntent, string[]> = {
   RESEARCH: ["what is", "explained", "beginner guide", "how it works", "terminology", "architecture basics"],
+  IMPLEMENTATION: ["step by step", "install", "configure", "connect", "build", "create", "publish", "run", "test", "complete workflow"],
   EVALUATION: ["vs", "comparison", "when to use", "trade-offs", "alternatives", "migration considerations"],
   COMMERCIAL_ASSISTANCE: ["tool selection", "hosting/provider choice", "cost comparison", "workflow/tool recommendation"],
 };
@@ -69,12 +76,12 @@ export const commercialSafeguards = {
 } as const;
 
 export const priorityOrder = [
-  "missing pillar",
-  "beginner research gap",
+  "missing practical how-to pillar",
+  "important tool review or MCP setup",
+  "complete real-world workflow",
+  "cost and plan comparison",
   "strong supporting evergreen",
-  "meaningful comparison/evaluation",
   "meaningful news/release",
-  "commercial-assistance article",
   "minor release / low-value commercial content",
 ] as const;
 

@@ -69,7 +69,7 @@ export async function loadExistingPosts(): Promise<ExistingPost[]> {
       )?.toLowerCase(),
       category: categoryId,
       guideType: tags.find((t) =>
-        ["tutorial", "explainer", "comparison", "workflow-recipe", "troubleshooting"].includes(t),
+        ["tutorial", "explainer", "comparison", "workflow-recipe", "troubleshooting", "tool-review", "setup-guide", "use-case-workflow", "cost-guide"].includes(t),
       ),
       published: data.published ? new Date(data.published).toISOString() : "",
       updated: data.updated ? new Date(data.updated).toISOString() : undefined,

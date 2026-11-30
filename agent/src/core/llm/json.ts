@@ -47,6 +47,38 @@ function findJsonEnd(text: string, start: number): number {
  * with a string-aware bracket matcher sidesteps that: any ``` inside a
  * JSON string is just text to the scanner, not a boundary.
  */
+function escapeControlCharactersInsideStrings(value: string): string {
+  let inString = false;
+  let escaped = false;
+  let output = "";
+  for (const char of value) {
+    const code = char.charCodeAt(0);
+    if (inString) {
+      if (escaped) {
+        output += char;
+        escaped = false;
+      } else if (char === "\\") {
+        output += char;
+        escaped = true;
+      } else if (char === '"') {
+        output += char;
+        inString = false;
+      } else if (code < 0x20) {
+        output += code === 0x0a ? "\\n"
+          : code === 0x0d ? "\\r"
+          : code === 0x09 ? "\\t"
+          : "\\u" + code.toString(16).padStart(4, "0");
+      } else {
+        output += char;
+      }
+    } else {
+      output += char;
+      if (char === '"') inString = true;
+    }
+  }
+  return output;
+}
+
 export function extractJson<T = unknown>(text: string): T {
   const start = text.search(/[[{]/);
   if (start === -1) {
@@ -56,11 +88,16 @@ export function extractJson<T = unknown>(text: string): T {
   if (end === -1) {
     throw new Error(`Unterminated JSON in LLM response: ${text.slice(0, 200)}`);
   }
+  const candidate = text.slice(start, end + 1);
   try {
-    return JSON.parse(text.slice(start, end + 1)) as T;
-  } catch (err) {
-    throw new Error(
-      `Malformed JSON in LLM response (${(err as Error).message}): ${text.slice(start, Math.min(end + 1, start + 300))}`,
-    );
+    return JSON.parse(candidate) as T;
+  } catch (firstError) {
+    try {
+      return JSON.parse(escapeControlCharactersInsideStrings(candidate)) as T;
+    } catch {
+      throw new Error(
+        "Malformed JSON in LLM response (" + (firstError as Error).message + "): " + candidate.slice(0, 300),
+      );
+    }
   }
 }

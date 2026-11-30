@@ -37,11 +37,11 @@ export const modelConfig = {
 export const limits = {
   /** Max news articles published per UTC calendar day. Kept low since the
    * Gemini/OpenRouter quota is shared with the Metarotation agent. */
-  maxNewsPerDay: 2,
+  maxNewsPerDay: 1,
   /** Publish at most one news article per workflow run. */
   maxNewsPerRun: 1,
   /** Minimum gap between successful news runs that publish content. */
-  minHoursBetweenNews: 6,
+  minHoursBetweenNews: 24,
   /** Minimum planner score (0-100) for a candidate to be written up. */
   newsScoreThreshold: 75,
   /** Only consider source items published within this window. Mirrors the
@@ -70,6 +70,10 @@ export const limits = {
     "workflow-recipe": 1000,
     comparison: 1200,
     troubleshooting: 800,
+    "tool-review": 1200,
+    "setup-guide": 1000,
+    "use-case-workflow": 1400,
+    "cost-guide": 1100,
   },
   minGuideTablesByType: {
     tutorial: 1,
@@ -77,9 +81,13 @@ export const limits = {
     "workflow-recipe": 1,
     comparison: 2,
     troubleshooting: 1,
+    "tool-review": 2,
+    "setup-guide": 1,
+    "use-case-workflow": 2,
+    "cost-guide": 2,
   },
-  /** Higher-risk guide formats get a second, deeper Gemini review. */
-  deepReviewGuideTypes: ["comparison", "workflow-recipe"] as const,
+  /** Higher-risk guides need extra review for commercial and workflow claims. */
+  deepReviewGuideTypes: ["comparison", "workflow-recipe", "tool-review", "cost-guide"] as const,
   /** LLM call retry attempts (per model) on 429/404/5xx before falling back. */
   llmRetries: 3,
   /** Minimum characters a YouTube item's description needs before we'll

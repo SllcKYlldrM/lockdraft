@@ -175,6 +175,10 @@ const GUIDE_TYPES: GuideType[] = [
   "comparison",
   "workflow-recipe",
   "troubleshooting",
+  "tool-review",
+  "setup-guide",
+  "use-case-workflow",
+  "cost-guide",
 ];
 
 /**
@@ -207,15 +211,19 @@ export function planGuideCandidates(
       const covered = new Set(
         guidePosts.filter((p) => p.topic === topic.id).map((p) => p.guideType),
       );
-      const missing = GUIDE_TYPES.find((t) => !covered.has(t) && gapFor(topic.id, t));
-      if (missing) {
-        const gap = gapFor(topic.id, missing);
-        if (!gap) continue;
+      const missing = GUIDE_TYPES
+        .filter((guideType) => !covered.has(guideType))
+        .map((guideType) => ({ guideType, gap: gapFor(topic.id, guideType) }))
+        .filter((item) => item.gap !== undefined)
+        .sort((a, b) => scoreContentGap(b.gap!).total - scoreContentGap(a.gap!).total)[0];
+      if (missing?.gap) {
+        const guideType = missing.guideType;
+        const gap = missing.gap;
         const priorityScore = scoreContentGap(gap).total;
         candidates.push({
           topic: topic.id,
           category: category.id,
-          guideType: missing,
+          guideType,
           gap: {
             title: gap.title,
             priority: gap.priority,

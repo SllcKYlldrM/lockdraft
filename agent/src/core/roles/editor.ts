@@ -77,8 +77,16 @@ export async function reviewArticle(
 source material it was written from — use it as your primary reference.
 
 The most reliable check: does every specific claim (product/model names,
-numbers, dates, API/parameter names) in the article actually appear in or
-follow from the source material below? Flag anything that doesn't. Do NOT
+numbers, dates, API/parameter names, plan availability, setup steps, tool
+permissions, data access, pricing, and usage limits) in the article actually
+appear in or follow from the source material below? Flag anything that doesn't.
+For tool reviews, verify the article does not call a documentation-based review
+a hands-on test. For MCP setup, check client and plan availability, authentication,
+least-privilege permissions, and read/write/delete risks. For cost guides, check
+pricing date, units, input/output rates, assumptions, arithmetic, and that
+subscriptions and API charges remain separate. For child-directed creator
+workflows, verify audience, safety, rights, and synthetic-media claims against
+the official source material. Do NOT
 flag a claim just because it's unfamiliar to you personally — a fast-moving
 AI ecosystem can post-date your own training data, but if it's genuinely
 present in the source material it's not fabricated. Separate sourced facts

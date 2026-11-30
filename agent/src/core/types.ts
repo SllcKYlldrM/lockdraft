@@ -39,7 +39,11 @@ export type GuideType =
   | "explainer"
   | "comparison"
   | "workflow-recipe"
-  | "troubleshooting";
+  | "troubleshooting"
+  | "tool-review"
+  | "setup-guide"
+  | "use-case-workflow"
+  | "cost-guide";
 
 /** A scored candidate the planner selected for the writer. */
 export interface NewsCandidate {
@@ -74,6 +78,7 @@ export interface GuideFactPack {
   topicId: string;
   category: string;
   officialUrl: string;
+  sourceUrls: string[];
   verifiedText: string;
   limitations: string[];
   sourceReady: boolean;

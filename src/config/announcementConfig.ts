@@ -6,7 +6,7 @@ export const announcementConfig: AnnouncementConfig = {
 
 	// 公告内容
 	content:
-		"Explore practical AI prompts for images, video, games, apps, YouTube, short films, branding, coding, and creative automation.",
+		"Learn how to use AI tools, review apps and extensions, connect MCP servers, build creator workflows, and estimate real usage costs.",
 
 	// 是否允许用户关闭公告
 	closable: true,
@@ -15,9 +15,9 @@ export const announcementConfig: AnnouncementConfig = {
 		// 启用链接
 		enable: true,
 		// 链接文本
-		text: "Browse prompts",
+		text: "Explore practical guides",
 		// 链接 URL
-		url: "/prompts/",
+		url: "/archive/",
 		// 内部链接
 		external: false,
 	},

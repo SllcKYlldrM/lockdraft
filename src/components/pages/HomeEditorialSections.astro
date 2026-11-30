@@ -2,7 +2,7 @@
 import type { CollectionEntry } from "astro:content";
 import PostCard from "@/components/layout/PostCard.astro";
 import { getCategoryList } from "@/utils/content-utils";
-import { getPostUrlBySlug, url } from "@/utils/url-utils";
+import { getCategoryUrl, getPostUrlBySlug, url } from "@/utils/url-utils";
 
 interface Props {
 	featuredPost: CollectionEntry<"posts">;
@@ -11,15 +11,24 @@ interface Props {
 
 const { featuredPost, promptCount } = Astro.props;
 const categories = await getCategoryList();
-const categoryNames = ["AI News", "Agents", "Automation", "Tutorials"];
+const categoryNames = [
+	"How-To Guides",
+	"AI Tool Reviews",
+	"MCP & Integrations",
+	"AI Workflows",
+	"AI Costs & Pricing",
+];
 const categoryMap = new Map(
 	categories.map((category) => [category.name, category]),
 );
-const featuredCategories = categoryNames
-	.map((name) => categoryMap.get(name))
-	.filter((category): category is NonNullable<typeof category> =>
-		Boolean(category),
-	);
+const featuredCategories = categoryNames.map((name) => {
+	const category = categoryMap.get(name);
+	return {
+		name,
+		count: category?.count ?? 0,
+		url: category?.url ?? getCategoryUrl(name),
+	};
+});
 ---
 
 <div class="home-editorial-sections flex flex-col gap-6 md:gap-8">
@@ -28,7 +37,7 @@ const featuredCategories = categoryNames
 			Make useful things with AI
 		</h2>
 		<p class="mt-2 max-w-3xl leading-relaxed text-neutral-600 dark:text-neutral-300">
-			LockDraft helps you turn ideas into practical work: generate visual concepts, plan AI videos and short films, prototype games, build apps, create YouTube content, design brands, and automate repeatable tasks. Use detailed guides and copy-ready prompts to move from a rough idea to a workable result.
+			LockDraft shows you how to use AI tools in real projects: review apps and extensions, connect MCP servers, build repeatable workflows, create videos and YouTube content, prototype apps and games, and estimate the cost before you commit.
 		</p>
 	</section>
 
@@ -61,7 +70,7 @@ const featuredCategories = categoryNames
 		<h2 id="topics-heading" class="mb-3 text-2xl font-bold text-neutral-900 dark:text-neutral-100">
 			Explore topics and workflows
 		</h2>
-		<div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+		<div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
 			{featuredCategories.map((category) => (
 				<a
 					href={category.url}
@@ -81,7 +90,7 @@ const featuredCategories = categoryNames
 		<div>
 			<h2 id="prompts-heading" class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Ready-to-use AI prompts</h2>
 			<p class="mt-1 text-neutral-600 dark:text-neutral-300">
-				Explore {promptCount} structured, copy-ready prompts for image generation, AI video, game and app development, YouTube production, short films, branding, coding, and automation. Replace the marked inputs and adapt each template to your project.
+				Explore {promptCount} structured, copy-ready prompts for image generation, AI video, game and app development, YouTube production, short films, branding, coding, and automation. Use them alongside the step-by-step guides and tool reviews.
 			</p>
 		</div>
 		<a

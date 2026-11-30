@@ -128,10 +128,15 @@ export async function runGuidePipeline(opts: GuideRunOptions = {}): Promise<RunS
     const relatedTitles = existingPosts
       .filter((p) => brief.relatedGuideSlugs.includes(p.slug))
       .map((p) => p.title);
+    const relatedTopicIds = new Set([candidate.topic, ...(topic?.relatedTopics ?? [])].filter(Boolean));
     const internalLinks = existingPosts
-      .filter((p) => p.category === topic?.category)
-      .slice(0, 3)
-      .map((p) => ({ slug: p.slug, title: p.title, category: p.category }));
+      .filter((post) =>
+        (post.topic && relatedTopicIds.has(post.topic)) ||
+        post.category === topic?.category
+      )
+      .sort((a, b) => new Date(b.published).getTime() - new Date(a.published).getTime())
+      .slice(0, 5)
+      .map((post) => ({ slug: post.slug, title: post.title, category: post.category }));
 
     emit("guide-writer", "Guide Writer", "active", `Writing ${brief.workingTitle}`);
     let article = await writeGuideArticle(brief, topic, relatedTitles, factPack, undefined, internalLinks);

@@ -2,11 +2,8 @@ name: Content agent — prompt
 
 on:
   schedule:
-    # Weekly (not daily like news/guide) — the prompts collection is a
-    # smaller, slower-growing library, and this keeps total LLM spend down
-    # given the shared Gemini/OpenRouter quota with the other two crons
-    # and with the Metarotation agent.
-    - cron: "30 10 * * *"
+    # Weekly — prompt templates support the practical guides rather than lead daily publishing.
+    - cron: "30 10 * * 3"
   workflow_dispatch: {}
 
 concurrency:

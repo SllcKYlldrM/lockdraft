@@ -45,18 +45,23 @@ export const siteConfig: SiteConfig = {
 	title: "LockDraft",
 
 	// 站点副标题
-	subtitle: "Make more with AI. Create, build, publish.",
+	subtitle: "Practical AI guides. Tools, workflows, real results.",
 
 	// 站点 URL
 	site_url: "https://lockdraft.com",
 
 	// 站点描述
 	description:
-		"LockDraft explores practical AI creation: building games with ChatGPT, developing films and stories with Claude, producing YouTube content with AI, choosing useful AI apps and extensions, and automating creative workflows.",
+		"LockDraft publishes practical AI how-to guides, tool and extension reviews, MCP setup tutorials, creator workflows, and transparent cost comparisons for building useful things with AI.",
 
 	// 站点关键词
 	keywords: [
 		"AI tools",
+		"AI tool reviews",
+		"MCP setup guides",
+		"AI how-to guides",
+		"AI workflow tutorials",
+		"AI API pricing",
 		"AI content creation",
 		"ChatGPT game development",
 		"Claude filmmaking",

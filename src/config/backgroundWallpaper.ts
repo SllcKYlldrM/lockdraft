@@ -57,14 +57,14 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			titleSize: "4.5rem",
 			// 主页横幅副标题
 			subtitle: [
-				"Turn visual ideas into better image-generation prompts",
-				"Plan AI video shots with consistent characters and scenes",
-				"Prototype playable games with an AI coding assistant",
-				"Build useful apps with structured coding prompts",
-				"Create YouTube scripts, thumbnails, and production plans",
-				"Develop short films, storyboards, and brand systems",
-				"Automate creative workflows without losing control",
-				"Copy-ready prompts for projects you can actually use",
+				"Find the right AI tool and learn how to use it",
+				"Install MCP servers and connect useful tools safely",
+				"Build a complete AI video workflow from script to edit",
+				"Create a YouTube channel with a realistic tool budget",
+				"Compare AI apps, extensions, permissions, and limits",
+				"Estimate token costs, subscriptions, and generation credits",
+				"Build apps and game prototypes with coding agents",
+				"Follow practical guides from idea to finished result",
 			],
 			// 主页横幅副标题字体大小
 			subtitleSize: "1.5rem",

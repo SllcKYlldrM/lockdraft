@@ -19,6 +19,10 @@ export interface TopicDefinition {
   category: string;
   officialUrl: string;
   shortDescription: string;
+  /** Additional official setup, policy, or pricing pages used for factual grounding. */
+  additionalUrls?: string[];
+  /** Other topic IDs whose published guides should be linked as next steps. */
+  relatedTopics?: string[];
 }
 
 export interface CategoryDefinition {
@@ -38,8 +42,11 @@ export const categories: CategoryDefinition[] = [
   { id: "automation", name: "Automation", slug: "automation" },
   { id: "tutorials", name: "Tutorials", slug: "tutorials" },
   { id: "ai-creation", name: "AI Creation", slug: "ai-creation" },
-  { id: "youtube-creation", name: "YouTube & Creator Workflows", slug: "youtube-creator-workflows" },
-  { id: "ai-tools", name: "AI Tools & Extensions", slug: "ai-tools-extensions" },
+  { id: "how-to", name: "How-To Guides", slug: "how-to-guides" },
+  { id: "tool-reviews", name: "AI Tool Reviews", slug: "ai-tool-reviews" },
+  { id: "mcp-integrations", name: "MCP & Integrations", slug: "mcp-integrations" },
+  { id: "ai-workflows", name: "AI Workflows", slug: "ai-workflows" },
+  { id: "ai-costs", name: "AI Costs & Pricing", slug: "ai-costs-pricing" },
 ];
 
 // Closed vocabulary: a model run may reuse these tags, but may not invent
@@ -54,6 +61,9 @@ export const postTagInventory = [
   "Open Source LLMs", "open-source-llms", "OpenAI", "prompt-caching", "Python",
   "python-sdk", "realtime-api", "research", "SDK", "Speculative Decoding",
   "tool-update", "tutorial", "Vision Language Models", "Workflow Automation",
+  "ai-how-to-basics", "mcp-server-setup", "ai-video-generation", "youtube-ai-workflows",
+  "ai-tools-extensions", "ai-video-production", "ai-costs", "ai-creator-costs", "ai-app-building",
+  "tool-review", "setup-guide", "use-case-workflow", "cost-guide",
 ] as const;
 
 // Categories for the separate `prompts` collection (src/content/prompts/,
@@ -202,22 +212,90 @@ export const topics: TopicDefinition[] = [
   {
     id: "ai-video-generation",
     name: "AI video and visual generation",
-    category: "ai-creation",
+    category: "tool-reviews",
     officialUrl: "https://ai.google.dev/gemini-api/docs/video",
-    shortDescription: "AI video, image, voice, and editing tools, including model capabilities and limitations.",
+    additionalUrls: ["https://ai.google.dev/gemini-api/docs/pricing"],
+    relatedTopics: ["ai-video-production", "youtube-ai-workflows", "ai-costs"],
+    shortDescription: "AI video generation tools, output controls, usage limits, pricing, and production fit.",
   },
   {
     id: "youtube-ai-workflows",
     name: "AI workflows for YouTube creators",
-    category: "youtube-creation",
+    category: "ai-workflows",
     officialUrl: "https://support.google.com/youtube/answer/14328491?hl=en",
-    shortDescription: "Research, scripting, narration, visuals, editing, thumbnails, metadata, and responsible AI disclosure.",
+    additionalUrls: [
+      "https://support.google.com/youtube/answer/9527654?hl=en",
+      "https://support.google.com/youtube/answer/9632097?hl=en",
+    ],
+    relatedTopics: ["ai-video-generation", "ai-costs", "ai-tools-extensions"],
+    shortDescription: "End-to-end YouTube creation, including audience settings, child-directed content, AI disclosure, production, and publishing.",
   },
   {
     id: "ai-tools-extensions",
     name: "AI plugins, apps, and extensions",
-    category: "ai-tools",
+    category: "tool-reviews",
     officialUrl: "https://help.openai.com/en/articles/11487775-apps-in-chatgpt",
-    shortDescription: "What AI extensions, ChatGPT apps, connectors, and browser add-ons do, and when they are useful.",
+    additionalUrls: [
+      "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt",
+      "https://help.openai.com/en/articles/12515353-building-with-the-apps-sdk",
+    ],
+    relatedTopics: ["mcp-server-setup", "ai-costs"],
+    shortDescription: "AI apps, connectors, extensions, permissions, setup requirements, limitations, and practical use cases.",
+  },
+  {
+    id: "ai-how-to-basics",
+    name: "Practical AI How-To Guides",
+    category: "how-to",
+    officialUrl: "https://platform.openai.com/docs/guides/text",
+    additionalUrls: ["https://help.openai.com/en/articles/11487775-apps-in-chatgpt"],
+    relatedTopics: ["ai-tools-extensions", "mcp-server-setup", "ai-costs"],
+    shortDescription: "Step-by-step methods for turning repeatable everyday tasks into safe, useful AI-assisted workflows.",
+  },
+  {
+    id: "mcp-server-setup",
+    name: "MCP Server Setup & Practical Integrations",
+    category: "mcp-integrations",
+    officialUrl: "https://modelcontextprotocol.io/docs/concepts/architecture",
+    additionalUrls: ["https://developers.openai.com/api/docs/guides/tools-connectors-mcp", "https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt"],
+    relatedTopics: ["ai-tools-extensions", "n8n", "ai-costs"],
+    shortDescription: "How to find, install, configure, permission, test, secure, and use MCP servers in real workflows.",
+  },
+  {
+    id: "ai-video-production",
+    name: "AI Video Production Workflows",
+    category: "ai-workflows",
+    officialUrl: "https://ai.google.dev/gemini-api/docs/video",
+    additionalUrls: ["https://ai.google.dev/gemini-api/docs/pricing"],
+    relatedTopics: ["ai-video-generation", "youtube-ai-workflows", "ai-costs"],
+    shortDescription: "Plan and produce videos from scripts and shots through generation, voice, editing, and delivery.",
+  },
+  {
+    id: "ai-costs",
+    name: "AI API Costs, Subscriptions & Credits",
+    category: "ai-costs",
+    officialUrl: "https://developers.openai.com/api/docs/pricing",
+    additionalUrls: ["https://platform.claude.com/docs/en/about-claude/pricing", "https://ai.google.dev/gemini-api/docs/pricing"],
+    relatedTopics: ["ai-video-generation", "ai-video-production", "youtube-ai-workflows", "ai-tools-extensions"],
+    shortDescription: "Compare API token rates, consumer subscriptions, video/image credits, and realistic workflow budgets.",
+  },
+  {
+    id: "ai-creator-costs",
+    name: "AI Creator Production Costs",
+    category: "ai-costs",
+    officialUrl: "https://ai.google.dev/gemini-api/docs/pricing",
+    additionalUrls: [
+      "https://developers.openai.com/api/docs/pricing",
+      "https://platform.claude.com/docs/en/about-claude/pricing",
+    ],
+    relatedTopics: ["ai-costs", "ai-video-production", "youtube-ai-workflows", "ai-video-generation"],
+    shortDescription: "Budget a real creator pipeline across research, text, image, video, voice, editing, and publishing tools.",
+  },
+  {
+    id: "ai-app-building",
+    name: "Building Apps & Games with AI",
+    category: "ai-workflows",
+    officialUrl: "https://developers.openai.com/codex/overview",
+    relatedTopics: ["ai-tools-extensions", "ai-costs"],
+    shortDescription: "Use coding agents to plan, build, test, debug, and ship small applications and game prototypes.",
   },
 ];

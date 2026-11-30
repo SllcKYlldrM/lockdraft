@@ -1,46 +1,33 @@
-# LockDraft Growth Backlog
+# LockDraft Practical AI Content Backlog
 
-Canonical backlog data lives in agent/content-gaps.ts; this table is the human-readable review surface. The list is capped at 20 candidates and was checked against the existing posts before selection. Affiliate influence is NONE for every row.
+Canonical planning records: agent/content-gaps.ts. How-to and real-world workflows lead; news is secondary. Affiliate availability never increases priority.
 
-| # | Candidate | Cluster | Intent | Category | Shape | Priority | Action | Affiliate |
-|---:|---|---|---|---|---|---|---|---|
-| 1 | What Is MCP? Architecture, Clients, Servers, and Permissions | MCP & Tool Use | RESEARCH | Tutorials | pillar | P1 | CREATE | none |
-| 2 | What Is RAG? Retrieval, Grounding, and the Vector Search Pipeline | RAG & Vector Search | RESEARCH | Tutorials | pillar | P1 | CREATE | none |
-| 3 | How Do AI Agents Work? Planning, Tools, State, and Memory | Agent Architecture & Memory | RESEARCH | Agents | pillar | P1 | CREATE | none |
-| 4 | What Is a Local LLM? Inference, GGUF, Quantization, and Hardware Fit | Local AI / Local LLM | RESEARCH | Tutorials | pillar | P1 | CREATE | possible |
-| 5 | MCP Tools, Resources, and Prompts: Choosing the Right Capability | MCP & Tool Use | EVALUATION | Agents | supporting | P1 | CREATE | none |
-| 6 | RAG Retrieval Choices: Vector, Hybrid, and Reranked Search | RAG & Vector Search | EVALUATION | Tutorials | supporting | P1 | CREATE | possible |
-| 7 | Ollama vs Transformers vs GGUF Workflows for Local Inference | Local AI / Local LLM | EVALUATION | Tutorials | supporting | P1 | CREATE | possible |
-| 8 | ReAct vs Plan-and-Execute: When Each Agent Control Pattern Fits | Agent Architecture & Memory | EVALUATION | Agents | supporting | P1 | UPDATE EXISTING | none |
-| 9 | Reliable n8n Agent Workflows: Retries, Observability, and Recovery | AI Automation Platforms | RESEARCH | Automation | pillar | P1 | CREATE | possible |
-| 10 | Prompt Evaluation and Regression Testing for Production Systems | Evaluation & Observability | EVALUATION | Tutorials | supporting | P1 | CREATE | none |
-| 11 | Structured Output and Tool Calling: Reliable Model-to-Code Boundaries | AI Fundamentals for Practitioners | RESEARCH | Tutorials | supporting | P2 | CREATE | none |
-| 12 | MCP Security Boundaries: Permissions, Tool Trust, and Data Exposure | MCP & Tool Use | EVALUATION | Agents | supporting | P2 | CREATE | none |
-| 13 | Local vs Hosted Inference: Cost, Privacy, Latency, and Maintenance | Local AI / Local LLM | COMMERCIAL_ASSISTANCE | Tutorials | supporting | P2 | CREATE | strong |
-| 14 | n8n vs Make vs Zapier for AI Workflows: Setup, Limits, and Portability | AI Automation Platforms | EVALUATION | Automation | supporting | P2 | CREATE | strong |
-| 15 | AI API Cost Basics: Tokens, Caching, Batching, and Context Control | AI API Cost & Usage | COMMERCIAL_ASSISTANCE | Automation | supporting | P2 | CREATE | possible |
-| 16 | AI Coding Agent Workflows: Choosing by Repo Risk, Control, and Portability | AI Coding Tools | EVALUATION | Agents | supporting | P2 | CREATE | strong |
-| 17 | Measuring Agent Reliability: Traces, Evals, Hallucinations, and Regressions | Evaluation & Observability | RESEARCH | Agents | supporting | P2 | CREATE | possible |
-| 18 | Reading AI Model Benchmarks: Context, Latency, Cost, and Task Fit | Model Selection & Benchmarks | EVALUATION | Tutorials | supporting | P2 | CREATE | none |
-| 19 | Agent Memory Explained: Conversation State, Long-Term Storage, and Failure Modes | Agent Architecture & Memory | RESEARCH | Agents | supporting | P2 | CREATE | possible |
-| 20 | RAG Failure Modes: Retrieval Checks, Citations, and Fallback Behavior | RAG & Vector Search | EVALUATION | Tutorials | supporting | P2 | CREATE | possible |
+## First publishing sequence
 
-## Next 10 priorities
+| Priority | Planned article | Format |
+|---|---|---|
+| P1 | Install and Configure an MCP Server: Local vs Remote, Permissions, and First Tool Call | Setup |
+| P1 | 7 Practical Things You Can Do with MCP Servers in AI Assistants | Workflow |
+| P1 | MCP vs Built-In Apps and Connectors: Which Integration Should You Use? | Comparison |
+| P1 | ChatGPT Apps and Connectors Reviewed: What They Access and What You Can Automate | Tool review |
+| P1 | AI Video Generator Review: Output Quality, Controls, Limits, and Pricing | Tool review |
+| P1 | Create a Complete Video with AI: From Idea and Script to Shots, Voice, and Editing | Workflow |
+| P1 | Build a Children's YouTube Channel with AI: Workflow, Tools, Costs, and Safety | Workflow |
+| P1 | Estimate AI API Costs: Input Tokens, Output Tokens, Caching, and Monthly Usage | Cost guide |
+| P1 | What Does an AI Creator Workflow Really Cost? Text, Images, Video, Voice, and Editing | Cost guide |
 
-1. What Is MCP?
-2. What Is RAG?
-3. How Do AI Agents Work?
-4. What Is a Local LLM?
-5. MCP Tools, Resources, and Prompts
-6. RAG Retrieval Choices
-7. Ollama vs Transformers vs GGUF
-8. Update the existing ReAct vs Plan-and-Execute article
-9. Reliable n8n Agent Workflows
-10. Prompt Evaluation and Regression Testing
+## Editorial clusters
 
-These priorities intentionally balance beginner research, evergreen guides, comparison, agents, automation, local AI, MCP, and RAG. News volume and affiliate potential do not override this order.
+1. Tool reviews: AI apps, extensions, video/image/voice tools, coding agents and creator software.
+2. MCP and integrations: protocol basics, client compatibility, local/remote installation, credentials, permissions, security and use cases.
+3. How-to: verified step-by-step setup, configuration, troubleshooting and reproducible examples.
+4. AI workflows: video production, YouTube channels, brand systems, apps/games and repeatable business tasks.
+5. AI costs: token calculations, subscriptions, generation credits, hosting and realistic low/typical/high budgets.
 
-## Rejection filters
+## Related article graph
 
-Skip generic “best tools” lists, coupon/deal pages, thin affiliate comparisons, untested rankings, repeated repackaging of the same tools, product-page rewrites, and sponsored-looking editorial without disclosure. A comparison requires use case, strengths, limitations, verifiable cost, privacy/data handling where relevant, setup complexity, target user, and portability/lock-in analysis.
+A tool review links to its installation guide and to a practical workflow that uses it. A workflow links to the tools and setup instructions it needs. A cost guide links to the tools/workflows priced. Only published URLs may be linked. Cross-category links are encouraged when genuinely related.
 
+## News and monetization
+
+News runs selectively twice weekly and only covers material product, security, pricing or model changes. Prompt templates update weekly. Affiliate links require a real approved tracked URL and clear disclosure; editorial priority and rankings never depend on commission.
