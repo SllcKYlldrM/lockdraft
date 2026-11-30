@@ -6,7 +6,7 @@ export const announcementConfig: AnnouncementConfig = {
 
 	// 公告内容
 	content:
-		"Welcome to LockDraft — practical AI news, agent patterns, automation workflows, and ready-to-use prompts.",
+		"Explore practical AI prompts for images, video, games, apps, YouTube, short films, branding, coding, and creative automation.",
 
 	// 是否允许用户关闭公告
 	closable: true,
@@ -15,9 +15,9 @@ export const announcementConfig: AnnouncementConfig = {
 		// 启用链接
 		enable: true,
 		// 链接文本
-		text: "Learn more",
+		text: "Browse prompts",
 		// 链接 URL
-		url: "/about/",
+		url: "/prompts/",
 		// 内部链接
 		external: false,
 	},

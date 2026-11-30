@@ -57,10 +57,14 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			titleSize: "4.5rem",
 			// 主页横幅副标题
 			subtitle: [
-				"AI news, without the hype",
-				"Agent architectures that actually ship",
-				"Automation workflows, step by step",
-				"A growing library of ready-to-use prompts",
+				"Turn visual ideas into better image-generation prompts",
+				"Plan AI video shots with consistent characters and scenes",
+				"Prototype playable games with an AI coding assistant",
+				"Build useful apps with structured coding prompts",
+				"Create YouTube scripts, thumbnails, and production plans",
+				"Develop short films, storyboards, and brand systems",
+				"Automate creative workflows without losing control",
+				"Copy-ready prompts for projects you can actually use",
 			],
 			// 主页横幅副标题字体大小
 			subtitleSize: "1.5rem",

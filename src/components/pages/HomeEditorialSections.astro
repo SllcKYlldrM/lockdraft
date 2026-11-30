@@ -25,19 +25,19 @@ const featuredCategories = categoryNames
 <div class="home-editorial-sections flex flex-col gap-6 md:gap-8">
 	<section class="card-base p-5 md:p-6" aria-labelledby="editorial-intro-heading">
 		<h2 id="editorial-intro-heading" class="text-xl font-bold text-neutral-900 dark:text-neutral-100">
-			Practical AI publishing
+			Make useful things with AI
 		</h2>
 		<p class="mt-2 max-w-3xl leading-relaxed text-neutral-600 dark:text-neutral-300">
-			LockDraft covers AI news, agent systems, automation workflows, and practical guides for building and evaluating useful tools.
+			LockDraft helps you turn ideas into practical work: generate visual concepts, plan AI videos and short films, prototype games, build apps, create YouTube content, design brands, and automate repeatable tasks. Use detailed guides and copy-ready prompts to move from a rough idea to a workable result.
 		</p>
 	</section>
 
 	<section aria-labelledby="featured-heading">
 		<div class="mb-3 flex items-center justify-between gap-4">
 			<h2 id="featured-heading" class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">
-				Featured Evergreen
+				Start with a practical guide
 			</h2>
-			<span class="shrink-0 text-sm font-semibold text-(--primary)">Featured Guide</span>
+			<span class="shrink-0 text-sm font-semibold text-(--primary)">Editor's pick</span>
 		</div>
 		<PostCard
 			entry={featuredPost}
@@ -59,7 +59,7 @@ const featuredCategories = categoryNames
 
 	<section aria-labelledby="topics-heading">
 		<h2 id="topics-heading" class="mb-3 text-2xl font-bold text-neutral-900 dark:text-neutral-100">
-			Explore by Topic
+			Explore topics and workflows
 		</h2>
 		<div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
 			{featuredCategories.map((category) => (
@@ -79,16 +79,16 @@ const featuredCategories = categoryNames
 
 	<section class="card-base flex flex-col gap-3 p-5 sm:flex-row sm:items-center sm:justify-between md:p-6" aria-labelledby="prompts-heading">
 		<div>
-			<h2 id="prompts-heading" class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Prompts</h2>
+			<h2 id="prompts-heading" class="text-2xl font-bold text-neutral-900 dark:text-neutral-100">Ready-to-use AI prompts</h2>
 			<p class="mt-1 text-neutral-600 dark:text-neutral-300">
-				Browse {promptCount} ready-to-use prompts for AI models, agents, and automation workflows.
+				Explore {promptCount} structured, copy-ready prompts for image generation, AI video, game and app development, YouTube production, short films, branding, coding, and automation. Replace the marked inputs and adapt each template to your project.
 			</p>
 		</div>
 		<a
 			href={url("/prompts/")}
 			class="btn-regular focus-ring-inset inline-flex min-h-11 items-center justify-center rounded-lg px-4 font-semibold"
 		>
-			Explore prompts
+			Browse the prompt library
 		</a>
 	</section>
 </div>
