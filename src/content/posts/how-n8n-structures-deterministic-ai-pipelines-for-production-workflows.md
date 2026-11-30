@@ -14,6 +14,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://blog.n8n.io/deterministic-ai/'
+image: >-
+  /images/posts/how-n8n-structures-deterministic-ai-pipelines-for-production-workflows.jpg
 ---
 
 ## What changed

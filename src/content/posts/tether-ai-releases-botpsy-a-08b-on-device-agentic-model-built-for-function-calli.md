@@ -16,6 +16,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/qvac/botpsy'
+image: >-
+  /images/posts/tether-ai-releases-botpsy-a-08b-on-device-agentic-model-built-for-function-calli.jpg
 ---
 
 ## What changed

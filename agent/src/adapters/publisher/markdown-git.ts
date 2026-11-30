@@ -5,6 +5,7 @@ import type { Article, PromptArticle } from "../../core/types.ts";
 import { contentDirFor, promptsDir } from "../site-context.ts";
 import { categories } from "../../../topics.ts";
 import { normalizeTags } from "../../core/quality/editorial.ts";
+import { generateArticleCover } from "../cover-image.ts";
 
 /**
  * Writes an article as a Markdown file with YAML frontmatter into the
@@ -26,6 +27,15 @@ export async function publishArticle(article: Article): Promise<string> {
   const extraTags: string[] = [fm.newsType, fm.guideType].filter(Boolean) as string[];
   const tags = normalizeTags([...fm.tags, ...extraTags]);
 
+  const image = await generateArticleCover({
+    slug: fm.slug,
+    title: fm.title,
+    description: fm.description,
+    category: categoryName,
+    tags,
+    body: article.body,
+  });
+
   // No `image` field — the site turned off cover images entirely
   // (coverImageConfig.enableInPost: false); see the removed
   // src/core/roles/artist.ts for why (AI-generated abstract covers with
@@ -36,6 +46,7 @@ export async function publishArticle(article: Article): Promise<string> {
     published: fm.published,
     draft: fm.draft,
     description: fm.description,
+    image,
     tags,
     category: categoryName,
     author: fm.author,

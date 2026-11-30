@@ -13,6 +13,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/allenai/astabrief'
+image: >-
+  /images/posts/ai2-open-sources-astabrief-8b-for-fast-scientific-report-generation.jpg
 ---
 
 ## What changed

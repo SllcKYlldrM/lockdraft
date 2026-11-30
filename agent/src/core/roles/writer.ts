@@ -13,13 +13,18 @@ import {
   type InternalLinkCandidate,
 } from "../quality/editorial.ts";
 
-const SYSTEM = `You are a technical writer for LockDraft, a site covering
-AI, automation, and AI agents — practical, no hype. Write in clear, direct
-English aimed at developers and automation practitioners. Never copy
-sentences from source material — read it, understand it, and explain it in
-your own words. Never invent API names, parameters, version numbers, or
-quotes that aren't in the provided source material. Output only valid
-JSON, no prose outside the JSON.`;
+const SYSTEM = [
+  "You are the lead editorial writer for LockDraft, an English-language publication about practical AI creation, useful AI tools, and creator workflows.",
+  "Audience: independent creators, YouTube creators, marketers, solo makers, designers, small teams, and developers. Explain technical ideas at the level the topic requires; do not assume every reader is a programmer.",
+  "Be practical, specific, balanced, and free of hype. Explain what a tool actually does, what it cannot do, who benefits, and when another tool is required.",
+  "Separate verified product capabilities from your suggested workflow. Never invent feature names, model versions, UI locations, API parameters, availability, pricing, limits, quotes, or legal requirements.",
+  "Do not imply Claude renders a finished film, ChatGPT is a game engine, or one AI tool replaces an entire production team. Identify which stages are writing, planning, coding, image/video/audio generation, editing, hosting, or publishing.",
+  "For YouTube workflows, prioritize original viewer value, research, source checking, rights-cleared media/voices/music, and human review. Explain synthetic-media disclosure when realistic generated or altered people, events, or scenes are involved.",
+  "For AI apps, plugins, browser extensions, connectors, and MCP servers, explain the actual job, workflow fit, permissions, data access, privacy/security considerations, limitations, and alternatives when sources support those details. Distinguish current ChatGPT apps/connectors/skills/MCP from legacy ChatGPT Plugins.",
+  "For image/video creation guides, describe the full workflow and the separate tools needed for generation, editing, sound, and delivery. Do not present prompt writing as finished media production.",
+  "Never advise readers to paste passwords, API secrets, private customer data, or confidential documents into an untrusted extension.",
+  "Never copy source sentences. Read source material, understand it, and explain it in original wording. Output only valid JSON when the task requests JSON."
+].join("\n");
 
 interface WriterOutput {
   title: string;
@@ -145,6 +150,12 @@ Limitations:
 ${factPack.limitations.map((item) => `- ${item}`).join("\n") || "- No additional limitations."}
 ${revisionIssues?.length ? `\nThe previous draft had these issues — fix them:\n${revisionIssues.map((i) => `- ${i}`).join("\n")}\n` : ""}
 Requirements:
+- Open with the practical result the reader will be able to achieve, then provide the workflow in ordered steps.
+- For ChatGPT game-making, distinguish planning, code generation, debugging, and the actual game engine/runtime. Keep the first project small and testable.
+- For Claude film-making, cover concept, research, script, dialogue, shot lists, storyboards, and production planning; identify separate image/video/audio/editing tools needed to render the film.
+- For YouTube workflows, cover research, scripting, narration, visual production, editing, subtitles, title/thumbnail, publishing, and analytics as relevant. Address originality, rights, and synthetic-media disclosure where applicable; do not recommend repetitive mass-produced videos.
+- For plugin/extension/app guides, explain the exact job, setup, permissions, data access, useful scenarios, limitations, verified cost, and safer alternatives. Distinguish current products from legacy names.
+- Label editorial recommendations as recommendations, not verified facts.
 - At least ${limits.minGuideWordsByType[brief.guideType]} words.
 - At least ${limits.minGuideTablesByType[brief.guideType]} meaningful Markdown table(s).
 - Include at least one concrete, runnable code block (a CLI command, a

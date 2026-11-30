@@ -16,6 +16,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/reflection-beam'
+image: >-
+  /images/posts/reflection-debuts-beam-a-501b-open-moe-llm-optimized-for-coding-and-agent-workfl.jpg
 ---
 
 ## What changed

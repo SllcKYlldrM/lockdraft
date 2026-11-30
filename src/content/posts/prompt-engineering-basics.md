@@ -1,11 +1,17 @@
 ---
-title: "Prompt Engineering Basics: Structure Beats Cleverness"
-published: 2026-09-18
-updated: 2026-09-29
-description: "A practical prompt engineering framework for clearer instructions, useful context, constraints, examples, output formats, and repeatable evaluation."
-tags: [prompt-engineering, basics]
+title: 'Prompt Engineering Basics: Structure Beats Cleverness'
+published: 2026-09-18T00:00:00.000Z
+updated: 2026-09-29T00:00:00.000Z
+description: >-
+  A practical prompt engineering framework for clearer instructions, useful
+  context, constraints, examples, output formats, and repeatable evaluation.
+tags:
+  - prompt-engineering
+  - basics
 category: Tutorials
-sourceLink: 'https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview'
+sourceLink: >-
+  https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview
+image: /images/posts/prompt-engineering-basics.jpg
 ---
 
 Prompt quality usually improves when the task is easier to understand, not when the prompt contains a clever phrase. A useful prompt gives the model a clear job, the context it needs, the constraints that matter, and a definition of a successful result.

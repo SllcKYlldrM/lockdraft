@@ -37,6 +37,9 @@ export const categories: CategoryDefinition[] = [
   { id: "agents", name: "Agents", slug: "agents" },
   { id: "automation", name: "Automation", slug: "automation" },
   { id: "tutorials", name: "Tutorials", slug: "tutorials" },
+  { id: "ai-creation", name: "AI Creation", slug: "ai-creation" },
+  { id: "youtube-creation", name: "YouTube & Creator Workflows", slug: "youtube-creator-workflows" },
+  { id: "ai-tools", name: "AI Tools & Extensions", slug: "ai-tools-extensions" },
 ];
 
 // Closed vocabulary: a model run may reuse these tags, but may not invent
@@ -61,6 +64,13 @@ export const postTagInventory = [
 // there's no natural mapping to `topics`/`categories`. See
 // roles/prompt-planner.ts for how these are rotated through.
 export const promptCategories: string[] = [
+  "image-generation",
+  "video-production",
+  "game-development",
+  "app-development",
+  "youtube-creator",
+  "film-and-video",
+  "design-branding",
   "coding",
   "agents",
   "automation",
@@ -81,6 +91,12 @@ export const promptTagInventory = [
   "retrieval", "root-cause-analysis", "security", "stack-trace", "structured-output",
   "system-prompt", "testing", "tool-use", "trade-offs", "troubleshooting",
   "workflow-audit", "workflow-design", "writing", "zapier", "make",
+  "image-generation", "art-direction", "composition", "visual-design",
+  "ai-video", "shot-list", "storyboard", "continuity", "game-development",
+  "prototype", "game-design", "coding", "app-development", "product-spec",
+  "youtube", "content-planning", "video-script", "thumbnail", "filmmaking",
+  "screenplay", "story-development", "branding", "graphic-design", "social-media",
+  "visual-identity",
 ] as const;
 
 export const topics: TopicDefinition[] = [
@@ -168,5 +184,40 @@ export const topics: TopicDefinition[] = [
     category: "tutorials",
     officialUrl: "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/be-clear-and-direct",
     shortDescription: "Structuring prompts and system messages for reliable output.",
+  },
+  {
+    id: "chatgpt-game-dev",
+    name: "Making games with ChatGPT",
+    category: "ai-creation",
+    officialUrl: "https://developers.openai.com/codex/overview",
+    shortDescription: "Using ChatGPT and coding agents to plan, prototype, debug, and improve small games.",
+  },
+  {
+    id: "claude-film-production",
+    name: "Making films with Claude",
+    category: "ai-creation",
+    officialUrl: "https://docs.claude.com/en/docs/build-with-claude/overview",
+    shortDescription: "Developing film concepts, scripts, scenes, dialogue, storyboards, and production plans with Claude.",
+  },
+  {
+    id: "ai-video-generation",
+    name: "AI video and visual generation",
+    category: "ai-creation",
+    officialUrl: "https://ai.google.dev/gemini-api/docs/video",
+    shortDescription: "AI video, image, voice, and editing tools, including model capabilities and limitations.",
+  },
+  {
+    id: "youtube-ai-workflows",
+    name: "AI workflows for YouTube creators",
+    category: "youtube-creation",
+    officialUrl: "https://support.google.com/youtube/answer/14328491?hl=en",
+    shortDescription: "Research, scripting, narration, visuals, editing, thumbnails, metadata, and responsible AI disclosure.",
+  },
+  {
+    id: "ai-tools-extensions",
+    name: "AI plugins, apps, and extensions",
+    category: "ai-tools",
+    officialUrl: "https://help.openai.com/en/articles/11487775-apps-in-chatgpt",
+    shortDescription: "What AI extensions, ChatGPT apps, connectors, and browser add-ons do, and when they are useful.",
   },
 ];

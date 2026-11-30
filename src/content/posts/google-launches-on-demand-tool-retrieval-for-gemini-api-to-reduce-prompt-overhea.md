@@ -15,6 +15,8 @@ category: AI News
 author: LockDraft
 sourceLink: >-
   https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+image: >-
+  /images/posts/google-launches-on-demand-tool-retrieval-for-gemini-api-to-reduce-prompt-overhea.jpg
 ---
 
 ## What changed

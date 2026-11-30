@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.311'
+image: >-
+  /images/posts/anthropic-releases-claude-code-v21311-with-self-hosted-runner-flags-and-auto-com.jpg
 ---
 
 ## What changed

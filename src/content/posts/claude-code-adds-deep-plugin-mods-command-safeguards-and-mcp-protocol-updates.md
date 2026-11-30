@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.287'
+image: >-
+  /images/posts/claude-code-adds-deep-plugin-mods-command-safeguards-and-mcp-protocol-updates.jpg
 ---
 
 ## What changed

@@ -16,6 +16,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.318'
+image: >-
+  /images/posts/anthropic-releases-claude-code-v21318-with-mod-effort-controls-and-gateway-iam-a.jpg
 ---
 
 ## What changed

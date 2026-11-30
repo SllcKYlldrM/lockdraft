@@ -13,6 +13,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://blog.n8n.io/ai-agent-memory-how-llm-agents-manage-state-in-production/'
+image: >-
+  /images/posts/n8n-highlights-cognee-verified-node-to-address-llm-state-management.jpg
 ---
 
 ## What changed

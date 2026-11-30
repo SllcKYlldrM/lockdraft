@@ -17,6 +17,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://github.com/ollama/ollama/releases/tag/v0.35.1'
+image: >-
+  /images/posts/ollama-v0351-adds-support-for-cloudflare-clef-decision-models-and-expanded-searc.jpg
 ---
 
 ## What changed

@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://github.com/ollama/ollama/releases/tag/v0.40.4'
+image: >-
+  /images/posts/ollama-v0404-brings-decision-models-to-cli-and-stabilizes-mlx-runner.jpg
 ---
 
 ## What changed

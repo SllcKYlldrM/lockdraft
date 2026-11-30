@@ -15,6 +15,8 @@ category: AI News
 author: LockDraft
 sourceLink: >-
   https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+image: >-
+  /images/posts/google-releases-gemini-omni-12-flash-with-15-second-video-generation-and-30perce.jpg
 ---
 
 ## What changed

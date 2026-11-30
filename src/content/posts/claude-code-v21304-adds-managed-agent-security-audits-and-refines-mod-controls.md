@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.304'
+image: >-
+  /images/posts/claude-code-v21304-adds-managed-agent-security-audits-and-refines-mod-controls.jpg
 ---
 
 ## What changed

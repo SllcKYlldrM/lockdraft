@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.332'
+image: >-
+  /images/posts/claude-code-v21332-introduces-mcp-skill-namespacing-preskillshellcommand-hooks-a.jpg
 ---
 
 ## What changed

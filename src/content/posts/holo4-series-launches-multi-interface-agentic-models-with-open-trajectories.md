@@ -13,8 +13,10 @@ tags:
   - ai-news
 category: AI News
 author: LockDraft
-updated: 2026-09-29
+updated: 2026-09-29T00:00:00.000Z
 sourceLink: 'https://huggingface.co/blog/Hcompany/holo4'
+image: >-
+  /images/posts/holo4-series-launches-multi-interface-agentic-models-with-open-trajectories.jpg
 ---
 
 ## What changed

@@ -15,6 +15,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.329'
+image: >-
+  /images/posts/claude-code-v21329-improves-hook-diagnostics-opentelemetry-support-and-file-hand.jpg
 ---
 
 ## What changed

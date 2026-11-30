@@ -15,6 +15,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/meta-muse-spark-open'
+image: >-
+  /images/posts/meta-releases-muse-spark-open-an-816b-multimodal-mixture-of-experts-model-for-de.jpg
 ---
 
 ## What changed

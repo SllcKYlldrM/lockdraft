@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.331'
+image: >-
+  /images/posts/claude-code-v21331-adds-cross-cloud-code-mode-gateway-controls-and-critical-stab.jpg
 ---
 
 ## What changed

@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/ggml-org/llama-cpp-v1'
+image: >-
+  /images/posts/llamacpp-and-ggml-reach-v100-formalizing-api-stability-and-semantic-versioning.jpg
 ---
 
 ## What changed

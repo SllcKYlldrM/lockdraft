@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.290'
+image: >-
+  /images/posts/claude-code-v21290-simplifies-managed-agent-onboarding-and-upgrades-plugin-hooks.jpg
 ---
 
 ## What changed

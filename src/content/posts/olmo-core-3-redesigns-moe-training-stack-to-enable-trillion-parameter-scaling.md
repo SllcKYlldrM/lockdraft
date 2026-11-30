@@ -12,6 +12,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/allenai/olmocore3'
+image: >-
+  /images/posts/olmo-core-3-redesigns-moe-training-stack-to-enable-trillion-parameter-scaling.jpg
 ---
 
 ## What changed

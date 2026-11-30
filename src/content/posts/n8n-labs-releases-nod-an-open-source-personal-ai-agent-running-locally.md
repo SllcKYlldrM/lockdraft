@@ -15,6 +15,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://blog.n8n.io/meet-nod/'
+image: >-
+  /images/posts/n8n-labs-releases-nod-an-open-source-personal-ai-agent-running-locally.jpg
 ---
 
 ## What changed

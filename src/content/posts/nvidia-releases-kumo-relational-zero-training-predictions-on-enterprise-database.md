@@ -15,6 +15,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/nvidia/kumo-relational'
+image: >-
+  /images/posts/nvidia-releases-kumo-relational-zero-training-predictions-on-enterprise-database.jpg
 ---
 
 ## What changed

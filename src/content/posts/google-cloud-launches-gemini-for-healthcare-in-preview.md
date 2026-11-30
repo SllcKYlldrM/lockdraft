@@ -13,6 +13,7 @@ category: AI News
 author: LockDraft
 sourceLink: >-
   https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/
+image: /images/posts/google-cloud-launches-gemini-for-healthcare-in-preview.jpg
 ---
 
 ## What changed

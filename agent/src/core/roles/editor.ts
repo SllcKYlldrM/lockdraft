@@ -157,6 +157,13 @@ export async function reviewPrompt(
   existingTitlesInCategory: string[],
 ): Promise<EditorVerdict> {
   const mechanicalIssues: string[] = [];
+    const placeholderCount = [...article.promptTemplate.matchAll(/\{\{[a-zA-Z0-9_]+\}\}/g)].length;
+    if (placeholderCount < 2) {
+      mechanicalIssues.push("Prompt template needs at least two descriptive {{placeholder}} fields to be reusable.");
+    }
+    if (article.promptTemplate.trim().split(/\s+/).length < 100) {
+      mechanicalIssues.push("Prompt template is too short to provide a useful task, constraints, and deliverables.");
+    }
 
   if (!/\{\{[a-zA-Z0-9_]+\}\}/.test(article.promptTemplate)) {
     mechanicalIssues.push(
@@ -180,8 +187,7 @@ export async function reviewPrompt(
     return { status: "revise", issues: mechanicalIssues };
   }
 
-  const prompt = `Review this reusable AI prompt template for an
-AI/automation site's prompt library. Check for:
+  const prompt = `Review this reusable prompt template for a practical AI creation, creator-workflow, software, and automation library. It may target image generation, video, film, games, apps, coding, YouTube, brand design, or automation. Check for:
 
 1. Genuine reusability — every {{placeholder}} should stand in for
    information that varies per use. Flag it if the template is really a
@@ -191,7 +197,9 @@ AI/automation site's prompt library. Check for:
    and structured, not vague ("help me with X").
 3. Whether it duplicates the purpose of an existing prompt too closely —
    check against this category's existing titles: ${existingTitlesInCategory.join(", ") || "(none yet)"}
-4. Tone/filler issues in the "When to use this" and "Tips" sections.
+4. Whether the prompt is category-specific and produces an actionable deliverable rather than generic advice.
+5. Whether image/video/game/app/YouTube/film/design prompts include relevant constraints, continuity, verification, and rights/privacy checks without inventing tool capabilities.
+6. Tone/filler issues in the "When to use this" and "Tips" sections.
 
 Title: ${article.frontmatter.title}
 Description: ${article.frontmatter.description}

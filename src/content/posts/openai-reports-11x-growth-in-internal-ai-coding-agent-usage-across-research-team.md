@@ -16,6 +16,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://openai.com/index/research-acceleration-jagged-frontier'
+image: >-
+  /images/posts/openai-reports-11x-growth-in-internal-ai-coding-agent-usage-across-research-team.jpg
 ---
 
 ## What changed

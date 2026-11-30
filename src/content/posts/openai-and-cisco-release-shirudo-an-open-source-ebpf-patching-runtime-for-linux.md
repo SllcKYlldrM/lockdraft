@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://openai.com/index/introducing-shirudo'
+image: >-
+  /images/posts/openai-and-cisco-release-shirudo-an-open-source-ebpf-patching-runtime-for-linux.jpg
 ---
 
 ## What changed

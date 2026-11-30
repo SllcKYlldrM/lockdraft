@@ -17,6 +17,8 @@ category: Automation
 author: LockDraft
 sourceLink: >-
   https://blog.n8n.io/new-in-n8n-public-api-rate-limits-that-keep-every-team-on-your-instance-running/
+image: >-
+  /images/posts/n8n-adds-native-public-api-rate-limits-and-safe-retry-mechanics-in-version-2470.jpg
 ---
 
 ## What changed

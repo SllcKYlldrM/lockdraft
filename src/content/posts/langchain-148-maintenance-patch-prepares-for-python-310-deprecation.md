@@ -15,6 +15,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.4.8'
+image: >-
+  /images/posts/langchain-148-maintenance-patch-prepares-for-python-310-deprecation.jpg
 ---
 
 ## What changed

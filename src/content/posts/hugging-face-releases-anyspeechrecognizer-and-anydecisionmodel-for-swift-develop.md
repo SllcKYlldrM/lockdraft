@@ -15,6 +15,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/anydecisionmodel'
+image: >-
+  /images/posts/hugging-face-releases-anyspeechrecognizer-and-anydecisionmodel-for-swift-develop.jpg
 ---
 
 ## What changed

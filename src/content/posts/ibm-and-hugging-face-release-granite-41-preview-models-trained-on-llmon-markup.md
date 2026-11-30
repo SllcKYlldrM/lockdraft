@@ -16,6 +16,8 @@ category: AI News
 author: LockDraft
 sourceLink: >-
   https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite
+image: >-
+  /images/posts/ibm-and-hugging-face-release-granite-41-preview-models-trained-on-llmon-markup.jpg
 ---
 
 ## What changed

@@ -16,6 +16,8 @@ category: AI News
 author: LockDraft
 sourceLink: >-
   https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/
+image: >-
+  /images/posts/harvard-study-finds-ai-coding-agents-boost-code-output-by-30percent-but-slow-cod.jpg
 ---
 
 ## What changed

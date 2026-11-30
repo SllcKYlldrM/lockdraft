@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.314'
+image: >-
+  /images/posts/claude-code-v21314-introduces-strict-working-directory-controls-and-idle-context.jpg
 ---
 
 ## What changed

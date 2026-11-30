@@ -5,10 +5,11 @@ import MainGridLayout from "@/layouts/MainGridLayout.astro";
 import "@/styles/pages/common.css";
 import "@/styles/pages/card-grid.css";
 import { getSortedPrompts } from "@/utils/content-utils";
+import { getPromptCategoryLabel } from "@/utils/prompt-category";
 
 const title = "Prompts";
 const description =
-	"A curated library of ready-to-use prompts for AI models, agents, and automation workflows. Copy, tweak, and ship.";
+	"Copy-ready prompts for generating images and videos, developing games and apps, producing YouTube content, building brands, coding, and automating creative work.";
 
 const prompts = await getSortedPrompts();
 const promptMeta = prompts.map((p) => ({
@@ -67,7 +68,7 @@ const models = Array.from(new Set(promptMeta.flatMap((p) => p.models))).sort();
 					</button>
 					{categories.map((c) => (
 						<button data-category={c} class="category-pill px-3 py-1.5 rounded-full text-sm font-medium transition-colors duration-200">
-							{c}
+							{getPromptCategoryLabel(c)}
 						</button>
 					))}
 				</div>

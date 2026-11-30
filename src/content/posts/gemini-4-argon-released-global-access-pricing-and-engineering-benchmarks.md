@@ -13,6 +13,8 @@ category: AI News
 author: LockDraft
 sourceLink: >-
   https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/
+image: >-
+  /images/posts/gemini-4-argon-released-global-access-pricing-and-engineering-benchmarks.jpg
 ---
 
 ## What changed

@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.317'
+image: >-
+  /images/posts/anthropic-releases-claude-code-v21317-with-fail-closed-sdk-hooks-and-gateway-cos.jpg
 ---
 
 ## What changed

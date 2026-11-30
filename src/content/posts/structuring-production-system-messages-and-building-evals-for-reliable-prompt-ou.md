@@ -12,6 +12,8 @@ tags:
   - tutorial
 category: Tutorials
 author: LockDraft
+image: >-
+  /images/posts/structuring-production-system-messages-and-building-evals-for-reliable-prompt-ou.jpg
 ---
 
 ## Moving Beyond Prompt Basics to Production Evaluation

@@ -15,6 +15,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://github.com/ollama/ollama/releases/tag/v0.40.11'
+image: >-
+  /images/posts/ollama-v04011-adds-native-macos-speech-generation-and-d3-decision-models.jpg
 ---
 
 ## What changed

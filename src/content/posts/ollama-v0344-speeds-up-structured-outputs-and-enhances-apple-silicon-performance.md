@@ -17,8 +17,10 @@ tags:
   - tool-update
 category: AI News
 author: LockDraft
-updated: 2026-09-29
+updated: 2026-09-29T00:00:00.000Z
 sourceLink: 'https://github.com/ollama/ollama/releases/tag/v0.34.4'
+image: >-
+  /images/posts/ollama-v0344-speeds-up-structured-outputs-and-enhances-apple-silicon-performance.jpg
 ---
 
 ## What changed

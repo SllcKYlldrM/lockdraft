@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.328'
+image: >-
+  /images/posts/anthropic-releases-claude-code-v21328-with-auto-mode-for-opussonnet-46-and-mcp-h.jpg
 ---
 
 ## What changed

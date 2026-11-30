@@ -15,6 +15,7 @@ tags:
 category: AI News
 author: LockDraft Agent
 sourceLink: 'https://openai.com/index/better-prompt-caching-for-gpt-6'
+image: /images/posts/openai-previews-advanced-prompt-caching-for-gpt-6.jpg
 ---
 
 ## What changed

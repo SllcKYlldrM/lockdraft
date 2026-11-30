@@ -45,24 +45,29 @@ export const siteConfig: SiteConfig = {
 	title: "LockDraft",
 
 	// 站点副标题
-	subtitle: "AI, automation & agents — practical, no hype.",
+	subtitle: "Make more with AI. Create, build, publish.",
 
 	// 站点 URL
 	site_url: "https://lockdraft.com",
 
 	// 站点描述
 	description:
-		"LockDraft covers practical AI news, agent architectures, automation workflows, and a curated library of ready-to-use prompts for builders and tinkerers.",
+		"LockDraft explores practical AI creation: building games with ChatGPT, developing films and stories with Claude, producing YouTube content with AI, choosing useful AI apps and extensions, and automating creative workflows.",
 
 	// 站点关键词
 	keywords: [
-		"AI",
-		"artificial intelligence",
-		"AI agents",
-		"automation",
+		"AI tools",
+		"AI content creation",
+		"ChatGPT game development",
+		"Claude filmmaking",
+		"AI video generation",
+		"YouTube automation",
+		"AI plugins",
+		"ChatGPT apps",
+		"AI extensions",
+		"creator workflows",
+		"AI automation",
 		"prompt engineering",
-		"prompts",
-		"LLM",
 		"n8n",
 		"MCP",
 	],
@@ -245,7 +250,7 @@ export const siteConfig: SiteConfig = {
 		// 是否显示随机文章推荐
 		randomPosts: true,
 		// OpenGraph图片功能，注意开启后要渲染很长时间，不建议本地调试的时候开启
-		generateOgImages: true,
+		generateOgImages: false,
 		// 沉浸阅读配置：电脑端文章详情页右下角按钮，进入后只留文章卡片+左侧目录
 		immersiveReading: {
 			// 总开关：false 则不显示按钮

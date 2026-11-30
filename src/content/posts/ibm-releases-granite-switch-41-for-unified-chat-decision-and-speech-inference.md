@@ -15,6 +15,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/ibm-granite/granite-switch-4-1'
+image: >-
+  /images/posts/ibm-releases-granite-switch-41-for-unified-chat-decision-and-speech-inference.jpg
 ---
 
 ## What changed

@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.309'
+image: >-
+  /images/posts/anthropic-releases-claude-code-v21309-with-security-patches-skill-namespacing-an.jpg
 ---
 
 ## What changed

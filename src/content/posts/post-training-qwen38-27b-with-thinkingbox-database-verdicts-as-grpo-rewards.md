@@ -13,6 +13,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/microsoft/thinkingbox-training'
+image: >-
+  /images/posts/post-training-qwen38-27b-with-thinkingbox-database-verdicts-as-grpo-rewards.jpg
 ---
 
 ## What changed

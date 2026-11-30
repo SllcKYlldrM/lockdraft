@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.319'
+image: >-
+  /images/posts/anthropic-releases-claude-code-v21319-with-background-mcp-tasks-gateway-updates.jpg
 ---
 
 ## What changed

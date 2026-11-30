@@ -12,6 +12,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization'
+image: >-
+  /images/posts/optimizing-slm-vocabularies-around-inference-pricing-cuts-decode-overhead.jpg
 ---
 
 ## What changed

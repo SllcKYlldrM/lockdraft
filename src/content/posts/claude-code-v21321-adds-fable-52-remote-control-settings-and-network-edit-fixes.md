@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.321'
+image: >-
+  /images/posts/claude-code-v21321-adds-fable-52-remote-control-settings-and-network-edit-fixes.jpg
 ---
 
 ## What changed

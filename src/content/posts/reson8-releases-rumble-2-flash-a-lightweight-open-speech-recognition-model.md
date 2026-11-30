@@ -12,6 +12,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/rumble-2-flash'
+image: >-
+  /images/posts/reson8-releases-rumble-2-flash-a-lightweight-open-speech-recognition-model.jpg
 ---
 
 ## What changed

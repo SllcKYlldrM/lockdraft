@@ -12,6 +12,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/inkling2mini'
+image: >-
+  /images/posts/thinking-machines-lab-releases-inkling-2-mini-looped-moe-model.jpg
 ---
 
 ## What changed

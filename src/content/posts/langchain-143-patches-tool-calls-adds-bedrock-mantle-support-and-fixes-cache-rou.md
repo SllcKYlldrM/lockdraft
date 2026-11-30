@@ -15,8 +15,10 @@ tags:
   - ai-news
 category: Agents
 author: LockDraft
-updated: 2026-09-29
+updated: 2026-09-29T00:00:00.000Z
 sourceLink: 'https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.4.3'
+image: >-
+  /images/posts/langchain-143-patches-tool-calls-adds-bedrock-mantle-support-and-fixes-cache-rou.jpg
 ---
 
 ## What changed

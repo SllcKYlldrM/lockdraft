@@ -15,6 +15,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://blog.n8n.io/n8n-nvidia-dgx-spark/'
+image: >-
+  /images/posts/deploying-self-hosted-n8n-ai-workflows-on-nvidia-dgx-spark-with-zero-cloud-apis.jpg
 ---
 
 ## What changed

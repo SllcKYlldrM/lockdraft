@@ -15,6 +15,8 @@ category: Automation
 author: LockDraft
 sourceLink: >-
   https://blog.n8n.io/build-n8n-workflows-with-gemini-4-argon-mcp-the-assistant-and-agents/
+image: >-
+  /images/posts/n8n-adds-native-support-for-gemini-4-argon-via-mcp-assistant-and-agents.jpg
 ---
 
 ## What changed

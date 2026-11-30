@@ -13,6 +13,8 @@ tags:
   - tutorial
 category: Tutorials
 author: LockDraft
+image: >-
+  /images/posts/scaling-prompt-engineering-building-an-evaluation-suite-for-production-claude-de.jpg
 ---
 
 ## Beyond Basic Prompting: The Production Evaluation Gap

@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/ibm-granite/granite-speech-5'
+image: >-
+  /images/posts/ibm-releases-granite-speech-50-open-source-models-for-high-speed-and-multilingua.jpg
 ---
 
 ## What changed

@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.307'
+image: >-
+  /images/posts/claude-code-v21307-adds-opentelemetry-safety-events-api-version-command-and-mcp.jpg
 ---
 
 ## What changed

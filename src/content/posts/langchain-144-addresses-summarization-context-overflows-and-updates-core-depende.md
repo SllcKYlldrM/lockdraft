@@ -15,6 +15,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.4.4'
+image: >-
+  /images/posts/langchain-144-addresses-summarization-context-overflows-and-updates-core-depende.jpg
 ---
 
 ## What changed

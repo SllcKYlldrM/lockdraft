@@ -12,6 +12,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1'
+image: >-
+  /images/posts/ibm-ships-granite-switch-411-patch-update-for-modular-adapter-architecture.jpg
 ---
 
 ## What changed

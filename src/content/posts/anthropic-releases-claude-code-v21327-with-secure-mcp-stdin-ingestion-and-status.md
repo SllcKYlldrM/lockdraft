@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.327'
+image: >-
+  /images/posts/anthropic-releases-claude-code-v21327-with-secure-mcp-stdin-ingestion-and-status.jpg
 ---
 
 ## What changed

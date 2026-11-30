@@ -15,8 +15,10 @@ tags:
   - ai-news
 category: Agents
 author: LockDraft
-updated: 2026-09-29
+updated: 2026-09-29T00:00:00.000Z
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.280'
+image: >-
+  /images/posts/claude-code-v21280-introduces-opus-55-tightens-auto-mode-and-fixes-agent-caching.jpg
 ---
 
 ## What changed

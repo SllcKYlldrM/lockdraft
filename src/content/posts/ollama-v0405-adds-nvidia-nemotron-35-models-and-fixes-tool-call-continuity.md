@@ -15,6 +15,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://github.com/ollama/ollama/releases/tag/v0.40.5'
+image: >-
+  /images/posts/ollama-v0405-adds-nvidia-nemotron-35-models-and-fixes-tool-call-continuity.jpg
 ---
 
 ## What changed

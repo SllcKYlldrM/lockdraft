@@ -15,6 +15,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.285'
+image: >-
+  /images/posts/claude-code-v21285-adds-provider-restrictions-desktop-integration-and-subagent-r.jpg
 ---
 
 ## What changed

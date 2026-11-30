@@ -15,6 +15,7 @@ category: AI News
 author: LockDraft
 sourceLink: >-
   https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/
+image: /images/posts/introducing-the-gemini-decisions-api-and-gemini-decision-1.jpg
 ---
 
 ## What changed

@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/tiiuae/falcon-asr'
+image: >-
+  /images/posts/tii-releases-falcon-asr-a-16b-parameter-model-targeted-at-arabic-dialects.jpg
 ---
 
 ## What changed

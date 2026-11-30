@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.293'
+image: >-
+  /images/posts/claude-code-v21293-adds-claude-haiku-55-support-mod-deferred-tools-and-mcp-memor.jpg
 ---
 
 ## What changed

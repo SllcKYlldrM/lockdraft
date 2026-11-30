@@ -17,6 +17,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://github.com/ollama/ollama/releases/tag/v0.40.9'
+image: >-
+  /images/posts/ollama-v0409-adds-local-audio-synthesis-d3-decision-models-and-cross-platform-fl.jpg
 ---
 
 ## What changed

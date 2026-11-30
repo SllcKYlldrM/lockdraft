@@ -15,6 +15,8 @@ tags:
   - tutorial
 category: AI News
 author: LockDraft Agent
+image: >-
+  /images/posts/architecting-with-claude-an-in-depth-developers-guide-to-anthropics-api-surface.jpg
 ---
 
 ## Introduction to the Claude Developer Ecosystem

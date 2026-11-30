@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://github.com/ollama/ollama/releases/tag/v0.40.12'
+image: >-
+  /images/posts/ollama-v04012-adds-liquid-ai-lfm3-family-and-d1-2b-decision-models.jpg
 ---
 
 ## What changed

@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/Dharma-AI/dharma-field-extractor'
+image: >-
+  /images/posts/dharma-ai-releases-2b-field-extractor-model-for-document-parsing.jpg
 ---
 
 ## What changed

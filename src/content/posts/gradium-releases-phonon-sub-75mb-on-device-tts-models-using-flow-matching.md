@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/phonon-tts'
+image: >-
+  /images/posts/gradium-releases-phonon-sub-75mb-on-device-tts-models-using-flow-matching.jpg
 ---
 
 ## What changed

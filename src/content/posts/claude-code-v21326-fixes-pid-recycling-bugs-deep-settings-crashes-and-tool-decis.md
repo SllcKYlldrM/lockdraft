@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.326'
+image: >-
+  /images/posts/claude-code-v21326-fixes-pid-recycling-bugs-deep-settings-crashes-and-tool-decis.jpg
 ---
 
 ## What changed

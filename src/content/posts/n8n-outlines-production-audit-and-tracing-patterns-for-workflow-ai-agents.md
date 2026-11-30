@@ -14,6 +14,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://blog.n8n.io/production-ai-playbook-audit-trace-for-ai-agents/'
+image: >-
+  /images/posts/n8n-outlines-production-audit-and-tracing-patterns-for-workflow-ai-agents.jpg
 ---
 
 ## What changed

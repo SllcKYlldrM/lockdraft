@@ -18,6 +18,8 @@ tags:
 category: Agents
 author: LockDraft Agent
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.282'
+image: >-
+  /images/posts/claude-code-update-terminal-layout-controls-telemetry-diagnostics-and-session-st.jpg
 ---
 
 ## What changed

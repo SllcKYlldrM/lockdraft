@@ -12,6 +12,8 @@ category: AI News
 author: LockDraft
 sourceLink: >-
   https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/
+image: >-
+  /images/posts/google-deploys-gemini-4-hydrogen-model-globally-to-google-search.jpg
 ---
 
 ## What changed

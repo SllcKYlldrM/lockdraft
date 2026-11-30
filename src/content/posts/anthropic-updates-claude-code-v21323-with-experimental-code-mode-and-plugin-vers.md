@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.323'
+image: >-
+  /images/posts/anthropic-updates-claude-code-v21323-with-experimental-code-mode-and-plugin-vers.jpg
 ---
 
 ## What changed

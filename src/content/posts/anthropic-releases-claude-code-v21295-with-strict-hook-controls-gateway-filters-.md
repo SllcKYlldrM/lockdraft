@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.295'
+image: >-
+  /images/posts/anthropic-releases-claude-code-v21295-with-strict-hook-controls-gateway-filters.jpg
 ---
 
 ## What changed

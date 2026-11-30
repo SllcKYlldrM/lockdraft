@@ -6,6 +6,7 @@ import CopyPromptButton from "@/components/pages/prompts/CopyPromptButton.astro"
 import MainGridLayout from "@/layouts/MainGridLayout.astro";
 import { getSortedPrompts } from "@/utils/content-utils";
 import { formatDateToYYYYMMDD } from "@/utils/date-utils";
+import { getPromptCategoryLabel } from "@/utils/prompt-category";
 import { url } from "@/utils/url-utils";
 
 export async function getStaticPaths() {
@@ -67,7 +68,7 @@ const {
 
         <div class="flex flex-wrap items-center gap-2 mt-3">
           <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-(--primary)/10 text-(--primary)">
-            {category}
+            {getPromptCategoryLabel(category)}
           </span>
           <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-neutral-500/10 text-neutral-600 dark:text-neutral-400">
             {difficulty}
@@ -123,7 +124,7 @@ const {
           <div
             data-analytics-prompt-copy
             data-prompt-slug={entry.id}
-            data-prompt-category={category}
+            data-prompt-category={getPromptCategoryLabel(category)}
             data-prompt-difficulty={difficulty}
           >
             <CopyPromptButton text={prompt} />

@@ -16,6 +16,8 @@ tags:
 category: AI News
 author: LockDraft Agent
 sourceLink: 'https://huggingface.co/blog/LiquidAI/lfm2-5-vl-dspark'
+image: >-
+  /images/posts/liquid-ai-releases-lfm25-vl-dspark-for-faster-vision-language-inference.jpg
 ---
 
 ## What changed

@@ -17,6 +17,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://github.com/ollama/ollama/releases/tag/v0.40.15'
+image: >-
+  /images/posts/ollama-v04015-adds-xiaomi-mimo-v26-autotrust-decision-models-and-multi-request-g.jpg
 ---
 
 ## What changed

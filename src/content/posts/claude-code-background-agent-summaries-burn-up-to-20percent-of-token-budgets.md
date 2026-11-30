@@ -12,6 +12,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce'
+image: >-
+  /images/posts/claude-code-background-agent-summaries-burn-up-to-20percent-of-token-budgets.jpg
 ---
 
 ## What changed

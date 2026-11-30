@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b'
+image: >-
+  /images/posts/liquid-ai-releases-lfm25-24b-a2b-for-fast-on-device-agentic-workflows.jpg
 ---
 
 ## What changed

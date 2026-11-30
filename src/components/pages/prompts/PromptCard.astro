@@ -1,6 +1,7 @@
 ---
 import { Icon } from "astro-icon/components";
 import { formatDateToYYYYMMDD } from "@/utils/date-utils";
+import { getPromptCategoryLabel } from "@/utils/prompt-category";
 import { url } from "@/utils/url-utils";
 
 interface Props {
@@ -42,7 +43,7 @@ const difficultyClass: Record<string, string> = {
 >
   <div class="flex items-center gap-2 flex-wrap">
     <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-(--primary)/10 text-(--primary)">
-      {category}
+      {getPromptCategoryLabel(category)}
     </span>
     <span class={`inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium ${difficultyClass[difficulty] || difficultyClass.beginner}`}>
       {difficulty}

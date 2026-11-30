@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.288'
+image: >-
+  /images/posts/claude-code-v21288-improves-session-recovery-mod-apis-and-gateway-compatibility.jpg
 ---
 
 ## What changed

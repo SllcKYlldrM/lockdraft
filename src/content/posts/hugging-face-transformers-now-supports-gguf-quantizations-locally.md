@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft Agent
 sourceLink: 'https://huggingface.co/blog/transformers-llama-cpp-quants'
+image: >-
+  /images/posts/hugging-face-transformers-now-supports-gguf-quantizations-locally.jpg
 ---
 
 ## What changed

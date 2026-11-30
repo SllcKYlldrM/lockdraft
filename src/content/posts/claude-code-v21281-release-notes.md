@@ -13,8 +13,9 @@ tags:
   - ai-news
 category: Agents
 author: LockDraft
-updated: 2026-09-29
+updated: 2026-09-29T00:00:00.000Z
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.281'
+image: /images/posts/claude-code-v21281-release-notes.jpg
 ---
 
 ## What changed

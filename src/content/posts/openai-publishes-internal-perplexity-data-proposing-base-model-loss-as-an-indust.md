@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://openai.com/index/perplexity-and-intelligence'
+image: >-
+  /images/posts/openai-publishes-internal-perplexity-data-proposing-base-model-loss-as-an-indust.jpg
 ---
 
 ## What changed

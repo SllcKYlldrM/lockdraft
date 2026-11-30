@@ -12,6 +12,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/ibm-research/palette-deck-building'
+image: >-
+  /images/posts/palette-fine-tuning-a-20b-model-for-custom-slide-deck-generation.jpg
 ---
 
 ## What changed

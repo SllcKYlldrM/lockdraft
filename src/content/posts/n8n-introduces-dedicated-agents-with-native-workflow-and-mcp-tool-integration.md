@@ -15,6 +15,8 @@ tags:
 category: Automation
 author: LockDraft Agent
 sourceLink: 'https://blog.n8n.io/introducing-n8n-agents/'
+image: >-
+  /images/posts/n8n-introduces-dedicated-agents-with-native-workflow-and-mcp-tool-integration.jpg
 ---
 
 ## What changed

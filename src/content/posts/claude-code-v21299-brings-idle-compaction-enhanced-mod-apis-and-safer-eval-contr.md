@@ -15,6 +15,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.299'
+image: >-
+  /images/posts/claude-code-v21299-brings-idle-compaction-enhanced-mod-apis-and-safer-eval-contr.jpg
 ---
 
 ## What changed

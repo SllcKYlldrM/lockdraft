@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.302'
+image: >-
+  /images/posts/claude-code-v21302-updates-auto-mode-controls-memory-limits-and-plugin-stability.jpg
 ---
 
 ## What changed

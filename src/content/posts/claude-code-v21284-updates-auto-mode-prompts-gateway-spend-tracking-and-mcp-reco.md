@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.284'
+image: >-
+  /images/posts/claude-code-v21284-updates-auto-mode-prompts-gateway-spend-tracking-and-mcp-reco.jpg
 ---
 
 ## What changed

@@ -13,6 +13,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.7'
+image: >-
+  /images/posts/n8n-v2497-patches-expression-engine-regression-and-mcp-execution-limits.jpg
 ---
 
 ## What changed

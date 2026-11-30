@@ -17,6 +17,8 @@ category: Agents
 author: LockDraft
 sourceLink: >-
   https://github.com/langchain-ai/langchain/releases/tag/langchain-deepseek%3D%3D1.2.0
+image: >-
+  /images/posts/langchain-updates-langchain-deepseek-to-120-with-langsmith-gateway-routing-and-p.jpg
 ---
 
 ## What changed

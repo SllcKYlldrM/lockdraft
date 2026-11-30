@@ -16,6 +16,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.310'
+image: >-
+  /images/posts/claude-code-update-adds-monitor-tool-refines-compaction-and-expands-enterprise-c.jpg
 ---
 
 ## What changed

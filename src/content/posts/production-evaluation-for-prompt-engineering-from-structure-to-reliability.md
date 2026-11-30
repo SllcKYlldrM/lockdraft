@@ -11,6 +11,8 @@ tags:
   - tutorial
 category: Tutorials
 author: LockDraft
+image: >-
+  /images/posts/production-evaluation-for-prompt-engineering-from-structure-to-reliability.jpg
 ---
 
 ## Moving Beyond Prompt Construction to Production Evaluation

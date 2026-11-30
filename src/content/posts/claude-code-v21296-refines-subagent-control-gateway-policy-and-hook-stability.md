@@ -16,6 +16,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.296'
+image: >-
+  /images/posts/claude-code-v21296-refines-subagent-control-gateway-policy-and-hook-stability.jpg
 ---
 
 ## What changed

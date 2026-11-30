@@ -15,6 +15,8 @@ category: AI News
 author: LockDraft
 sourceLink: >-
   https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+image: >-
+  /images/posts/openai-demonstrates-intrinsic-protein-design-capabilities-in-gpt-6-models.jpg
 ---
 
 ## What changed

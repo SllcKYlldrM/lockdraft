@@ -17,6 +17,8 @@ category: Automation
 author: LockDraft
 sourceLink: >-
   https://blog.n8n.io/build-safer-n8n-agents-and-workflows-with-google-gemini-4-carbon/
+image: >-
+  /images/posts/n8n-adds-google-gemini-4-carbon-with-high-security-benchmarks-and-extended-execu.jpg
 ---
 
 ## What changed

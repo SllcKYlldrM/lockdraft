@@ -13,6 +13,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://blog.n8n.io/introducing-n8n-v3/'
+image: >-
+  /images/posts/n8n-30-beta-drops-legacy-nodes-and-shifts-self-hosting-to-docker.jpg
 ---
 
 ## What changed

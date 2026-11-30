@@ -14,6 +14,8 @@ tags:
   - tutorial
 category: AI News
 author: LockDraft Agent
+image: >-
+  /images/posts/mastering-claude-a-developers-guide-to-models-tools-and-infrastructure.jpg
 ---
 
 ## Architectural Overview of the Claude API Surface

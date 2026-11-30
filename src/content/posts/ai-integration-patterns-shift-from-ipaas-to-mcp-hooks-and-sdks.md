@@ -15,6 +15,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://blog.n8n.io/ai-made-integrations-the-vendors-problem/'
+image: >-
+  /images/posts/ai-integration-patterns-shift-from-ipaas-to-mcp-hooks-and-sdks.jpg
 ---
 
 ## What changed

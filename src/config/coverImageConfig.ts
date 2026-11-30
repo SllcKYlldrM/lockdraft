@@ -1,44 +1,16 @@
 import type { CoverImageConfig } from "../types/coverImageConfig";
 
 /**
- * 文章封面图配置
- *
- * enableInPost - 是否在文章详情页显示封面图
- * enableInPostOverlay - 是否使用标题和元数据叠加在封面上的布局
- * showLoading - 是否显示封面图加载动画
- *
- * 随机封面图使用说明：
- * 1. 在文章的 Frontmatter 中添加 image: "api" 即可使用随机图功能
- * 2. 系统会依次尝试所有配置的 API，全部失败后保留 LQIP 并显示错误提示
- *
- * // 文章 Frontmatter 示例：
- * ---
- * title: 文章标题
- * image: "api"
- * ---
+ * Article covers are first-class content assets. Each post uses a locally
+ * hosted 1200x630 JPG for article cards, article pages and social previews.
+ * Random remote image APIs remain disabled.
  */
 export const coverImageConfig: CoverImageConfig = {
-	// 是否在文章详情页显示封面图
-	// 全站封面图关闭开关：设为 false 后，image-utils.ts 的
-	// processCoverImageSync() 会直接返回空字符串，所以文章详情页、
-	// PostCard 列表缩略图、OG/JSON-LD 图片都不会再使用任何封面图，
-	// 无论 frontmatter 是否设置了 image 字段。
-	enableInPost: false,
-
-	// 是否使用标题和元数据叠加在封面上的布局
+	enableInPost: true,
 	enableInPostOverlay: false,
-
-	// 是否显示转圈圈加载动画，会替代掉LQIP
 	showLoading: false,
-
 	randomCoverImage: {
-		// 随机封面图功能开关
 		enable: false,
-		// 封面图API列表
-		apis: [
-			"https://t.alcy.cc/pc",
-			"https://www.dmoe.cc/random.php",
-			"https://uapis.cn/api/v1/random/image?category=acg&type=pc",
-		],
+		apis: [],
 	},
 };

@@ -16,6 +16,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/agentic-evals'
+image: >-
+  /images/posts/hugging-face-standardizes-agentic-evaluation-abstractions-as-benchmark-datasets.jpg
 ---
 
 ## What changed

@@ -15,6 +15,7 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://blog.n8n.io/hallucination-detection-methods-for-ai-agent-workflows/'
+image: /images/posts/layered-hallucination-detection-strategies-for-n8n-ai-agents.jpg
 ---
 
 ## What changed

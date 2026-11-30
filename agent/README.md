@@ -49,13 +49,7 @@ minor patch notes without introducing a scheduler or programmatic topic farm.
 | Writer | `src/core/roles/writer.ts` | Writes a fully original article from source material (never copies phrasing) |
 | Editor | `src/core/roles/editor.ts` | Mechanical checks (word count, tables, duplicate headings) + LLM quality/fact pass |
 
-There is no cover-image role. An earlier Artist role generated one per
-article (official og:image → Gemini → local branded fallback), but the
-AI-generated ones were abstract gradients with no text/subject — added no
-informational value and looked nearly identical across articles — so the
-site turned off cover images entirely
-(`coverImageConfig.enableInPost: false`) and the agent stopped generating
-them. Posts publish with no `image` field.
+Article covers are now generated during publication. Each post receives a locally hosted 1200x630 JPG with a topic-specific visual, LockDraft branding, and readable headline typography. By default the cover is rendered locally at no image API cost. If the optional GEMINI_IMAGE_API_KEY secret is configured, the agent requests a 16:9 background from gemini-3.1-flash-lite-image and applies the same brand/headline overlay. An API failure falls back to local artwork and does not block article publication.
 
 A separate, smaller pipeline writes the `prompts` collection
 (`src/content/prompts/` — reusable fill-in-the-blank prompt templates, not

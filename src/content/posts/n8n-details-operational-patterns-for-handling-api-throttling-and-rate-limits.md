@@ -13,6 +13,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://blog.n8n.io/throttling-vs-rate-limiting/'
+image: >-
+  /images/posts/n8n-details-operational-patterns-for-handling-api-throttling-and-rate-limits.jpg
 ---
 
 ## What changed

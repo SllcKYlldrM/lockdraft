@@ -16,8 +16,10 @@ tags:
   - ai-news
 category: Agents
 author: LockDraft
-updated: 2026-09-29
+updated: 2026-09-29T00:00:00.000Z
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.283'
+image: >-
+  /images/posts/claude-code-v21283-introduces-strict-model-controls-prompt-auditing-and-gateway.jpg
 ---
 
 ## What changed

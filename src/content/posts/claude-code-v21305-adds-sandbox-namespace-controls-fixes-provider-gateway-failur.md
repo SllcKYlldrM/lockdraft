@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.305'
+image: >-
+  /images/posts/claude-code-v21305-adds-sandbox-namespace-controls-fixes-provider-gateway-failur.jpg
 ---
 
 ## What changed

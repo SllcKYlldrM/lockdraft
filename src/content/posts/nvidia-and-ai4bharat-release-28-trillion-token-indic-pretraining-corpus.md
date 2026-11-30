@@ -13,6 +13,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/nvidia/scaling-indic-pretraining'
+image: >-
+  /images/posts/nvidia-and-ai4bharat-release-28-trillion-token-indic-pretraining-corpus.jpg
 ---
 
 ## What changed

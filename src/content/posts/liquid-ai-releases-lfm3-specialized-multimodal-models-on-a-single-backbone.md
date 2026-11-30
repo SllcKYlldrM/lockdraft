@@ -13,6 +13,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/LiquidAI/lfm3'
+image: >-
+  /images/posts/liquid-ai-releases-lfm3-specialized-multimodal-models-on-a-single-backbone.jpg
 ---
 
 ## What changed

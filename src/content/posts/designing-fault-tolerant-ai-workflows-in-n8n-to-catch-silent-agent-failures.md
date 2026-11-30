@@ -15,6 +15,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://blog.n8n.io/fault-tolerance/'
+image: >-
+  /images/posts/designing-fault-tolerant-ai-workflows-in-n8n-to-catch-silent-agent-failures.jpg
 ---
 
 ## What changed

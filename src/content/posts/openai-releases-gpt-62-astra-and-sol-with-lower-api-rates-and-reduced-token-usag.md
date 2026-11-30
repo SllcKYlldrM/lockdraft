@@ -15,6 +15,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://openai.com/index/introducing-gpt-6-2-astra-sol'
+image: >-
+  /images/posts/openai-releases-gpt-62-astra-and-sol-with-lower-api-rates-and-reduced-token-usag.jpg
 ---
 
 ## What changed

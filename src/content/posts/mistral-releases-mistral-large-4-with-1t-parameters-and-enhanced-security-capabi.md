@@ -17,6 +17,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/mistral-large4'
+image: >-
+  /images/posts/mistral-releases-mistral-large-4-with-1t-parameters-and-enhanced-security-capabi.jpg
 ---
 
 ## What changed

@@ -1,10 +1,17 @@
 ---
-title: "ReAct vs. Plan-and-Execute: Choosing an AI Agent Control Pattern"
-published: 2026-09-16
-updated: 2026-09-29
-description: "Compare ReAct and plan-and-execute agent patterns by adaptiveness, planning overhead, tool use, latency, failure modes, and task fit."
-tags: [agents, react, planning, architecture]
+title: 'ReAct vs. Plan-and-Execute: Choosing an AI Agent Control Pattern'
+published: 2026-09-16T00:00:00.000Z
+updated: 2026-09-29T00:00:00.000Z
+description: >-
+  Compare ReAct and plan-and-execute agent patterns by adaptiveness, planning
+  overhead, tool use, latency, failure modes, and task fit.
+tags:
+  - agents
+  - react
+  - planning
+  - architecture
 category: Agents
+image: /images/posts/react-vs-plan-and-execute.jpg
 ---
 
 This article uses **ReAct** to mean the AI agent pattern “Reason + Act,” not the React JavaScript library. The two patterns below are control strategies for agents that use tools or interact with an environment. Neither is always better; the right choice depends on how predictable the task is and how expensive a wrong step becomes.

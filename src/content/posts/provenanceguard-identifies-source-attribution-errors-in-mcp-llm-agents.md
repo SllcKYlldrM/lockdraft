@@ -16,6 +16,8 @@ category: AI News
 author: LockDraft
 sourceLink: >-
   https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source
+image: >-
+  /images/posts/provenanceguard-identifies-source-attribution-errors-in-mcp-llm-agents.jpg
 ---
 
 ## What changed

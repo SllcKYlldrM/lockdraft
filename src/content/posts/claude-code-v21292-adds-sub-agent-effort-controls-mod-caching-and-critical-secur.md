@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.292'
+image: >-
+  /images/posts/claude-code-v21292-adds-sub-agent-effort-controls-mod-caching-and-critical-secur.jpg
 ---
 
 ## What changed

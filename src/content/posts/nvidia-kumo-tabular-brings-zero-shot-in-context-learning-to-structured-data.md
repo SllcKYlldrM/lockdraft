@@ -12,6 +12,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/nvidia/kumo-tabular'
+image: >-
+  /images/posts/nvidia-kumo-tabular-brings-zero-shot-in-context-learning-to-structured-data.jpg
 ---
 
 ## What changed

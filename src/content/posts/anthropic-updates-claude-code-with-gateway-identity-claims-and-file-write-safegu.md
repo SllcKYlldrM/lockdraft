@@ -17,6 +17,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.312'
+image: >-
+  /images/posts/anthropic-updates-claude-code-with-gateway-identity-claims-and-file-write-safegu.jpg
 ---
 
 ## What changed

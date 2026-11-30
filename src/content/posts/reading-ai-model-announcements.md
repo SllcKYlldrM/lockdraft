@@ -1,10 +1,17 @@
 ---
-title: "How to Evaluate an AI Model Announcement Before You Switch"
-published: 2026-09-19
-updated: 2026-09-29
-description: "A practical framework for checking benchmarks, context windows, pricing, availability, model naming, safety claims, and independent evaluations before adopting a new AI model."
-tags: [ai-news, benchmarks, evaluation]
+title: How to Evaluate an AI Model Announcement Before You Switch
+published: 2026-09-19T00:00:00.000Z
+updated: 2026-09-29T00:00:00.000Z
+description: >-
+  A practical framework for checking benchmarks, context windows, pricing,
+  availability, model naming, safety claims, and independent evaluations before
+  adopting a new AI model.
+tags:
+  - ai-news
+  - benchmarks
+  - evaluation
 category: AI News
+image: /images/posts/reading-ai-model-announcements.jpg
 ---
 
 Model announcements are useful starting points, but they are also marketing documents. A chart that says “state of the art” is not a deployment recommendation. Before changing a model, separate what the provider claims, what the documentation guarantees, and what your own evaluation shows.

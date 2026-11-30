@@ -12,6 +12,8 @@ tags:
 category: Automation
 author: LockDraft
 sourceLink: 'https://github.com/n8n-io/n8n/releases/tag/stable'
+image: >-
+  /images/posts/n8n-v2426-blocks-deprecated-nodes-and-expands-google-gemini-image-models.jpg
 ---
 
 ## What changed

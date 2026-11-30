@@ -17,6 +17,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://github.com/ollama/ollama/releases/tag/v0.40.16'
+image: >-
+  /images/posts/ollama-v04016-adds-ripple-preview-65b-fixes-api-truncation-and-cuts-mac-memory-u.jpg
 ---
 
 ## What changed

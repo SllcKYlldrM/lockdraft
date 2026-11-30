@@ -16,6 +16,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation'
+image: >-
+  /images/posts/nvidia-releases-four-16b-cosmos-3-nano-checkpoints-for-world-simulation-and-robo.jpg
 ---
 
 ## What changed

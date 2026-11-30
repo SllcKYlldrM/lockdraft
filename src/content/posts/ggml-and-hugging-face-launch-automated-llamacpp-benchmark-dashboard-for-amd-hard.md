@@ -14,6 +14,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://huggingface.co/blog/ggml-org/llamacpp-amd-bench'
+image: >-
+  /images/posts/ggml-and-hugging-face-launch-automated-llamacpp-benchmark-dashboard-for-amd-hard.jpg
 ---
 
 ## What changed

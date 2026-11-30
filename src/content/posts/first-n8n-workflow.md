@@ -1,13 +1,19 @@
 ---
-title: "Building Your First n8n Workflow: A Practical Walkthrough"
-published: 2026-09-17
-updated: 2026-09-29
-description: "Build a practical n8n webhook workflow that validates form data, filters spam, transforms the payload, and sends a clean result to another service."
-tags: [n8n, automation, tutorial]
+title: 'Building Your First n8n Workflow: A Practical Walkthrough'
+published: 2026-09-17T00:00:00.000Z
+updated: 2026-09-29T00:00:00.000Z
+description: >-
+  Build a practical n8n webhook workflow that validates form data, filters spam,
+  transforms the payload, and sends a clean result to another service.
+tags:
+  - n8n
+  - automation
+  - tutorial
 category: Automation
-series: "n8n from Zero"
+series: n8n from Zero
 seriesOrder: 1
 sourceLink: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/'
+image: /images/posts/first-n8n-workflow.jpg
 ---
 
 The first useful n8n workflow is not a trigger wired directly to a single action. It is a small pipeline that accepts an event, checks it, removes unwanted input, reshapes the data, and delivers a predictable result.

@@ -15,6 +15,8 @@ tags:
 category: Agents
 author: LockDraft
 sourceLink: 'https://github.com/anthropics/claude-code/releases/tag/v2.1.301'
+image: >-
+  /images/posts/claude-code-v21301-introduces-retry-limits-telemetry-enhancements-and-workflow-r.jpg
 ---
 
 ## What changed

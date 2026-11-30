@@ -11,6 +11,8 @@ tags:
 category: AI News
 author: LockDraft
 sourceLink: 'https://openai.com/index/combatting-adversarial-distillation'
+image: >-
+  /images/posts/openai-hardens-gpt-62-api-safeguards-to-block-adversarial-model-distillation.jpg
 ---
 
 ## What changed

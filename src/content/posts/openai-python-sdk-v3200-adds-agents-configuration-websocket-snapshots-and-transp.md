@@ -16,8 +16,10 @@ tags:
   - tool-update
 category: AI News
 author: LockDraft
-updated: 2026-09-29
+updated: 2026-09-29T00:00:00.000Z
 sourceLink: 'https://github.com/openai/openai-python/releases/tag/v3.20.0'
+image: >-
+  /images/posts/openai-python-sdk-v3200-adds-agents-configuration-websocket-snapshots-and-transp.jpg
 ---
 
 ## What changed
