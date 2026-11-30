@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 1
+          fetch-depth: 0
 
       - uses: pnpm/action-setup@v4
 
@@ -83,6 +83,33 @@ jobs:
         if: steps.changes.outputs.changed == 'true'
         run: pnpm build
 
+      - name: Commit and push
+        id: publish
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "lockdraft-agent"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(agent): publish news $(date -u +%Y-%m-%dT%H:%MZ)"
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "Could not rebase generated content onto the latest main."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push raced with another main update (attempt ${attempt}/3)."
+            if [ "$attempt" -lt 3 ]; then
+              sleep "$((attempt * 2))"
+            fi
+          done
+          echo "Could not publish after three synchronization attempts."
+          exit 1
+
       - name: Preserve unpublished output
         if: failure()
         run: |
@@ -90,6 +117,9 @@ jobs:
           git diff --binary HEAD -- src/content/posts public/images/posts agent/state > agent/failure-artifact/generated.diff || true
           git ls-files --others --exclude-standard src/content/posts public/images/posts agent/state | tar -czf agent/failure-artifact/untracked-content.tgz -T - || true
           cp agent/state/runs.jsonl agent/failure-artifact/runs.jsonl 2>/dev/null || true
+          if [ -n "${{ steps.publish.outputs.commit }}" ]; then
+            git format-patch -1 "${{ steps.publish.outputs.commit }}" --stdout > agent/failure-artifact/unpushed-commit.patch || true
+          fi
 
       - name: Upload unpublished output
         if: failure()
@@ -99,12 +129,3 @@ jobs:
           path: agent/failure-artifact
           retention-days: 14
           if-no-files-found: warn
-
-      - name: Commit and push
-        if: steps.changes.outputs.changed == 'true'
-        run: |
-          git config user.name "lockdraft-agent"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A
-          git commit -m "chore(agent): publish news $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
