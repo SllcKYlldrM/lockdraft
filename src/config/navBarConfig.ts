@@ -13,9 +13,6 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 	// 基础导航栏链接
 	const links: NavBarLink[] = [];
 
-	// 主页
-	links.push(LinkPresets.Home);
-
 	// 文章入口
 	links.push({
 		name: "Articles",
@@ -31,9 +28,6 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 
 	// 提示词库
 	links.push(LinkPresets.Prompts);
-
-	// 关于页面
-	links.push(LinkPresets.About);
 
 	return { links } as NavBarConfig;
 };
