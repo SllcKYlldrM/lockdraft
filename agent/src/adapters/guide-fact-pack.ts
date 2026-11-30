@@ -32,28 +32,37 @@ export async function buildGuideFactPack(
   const fetched = await Promise.all(
     sourceUrls.map(async (url) => ({ url, text: await fetchArticleText(url) })),
   );
-  const primary = fetched[0];
+  const readyIndex = fetched.findIndex(
+    (source) => assessSourceReadiness(source.text ?? "", MIN_GUIDE_SOURCE_WORDS).ready,
+  );
+  const primaryIndex = readyIndex >= 0 ? readyIndex : 0;
+  const primary = fetched[primaryIndex];
   const sourceAssessment = assessSourceReadiness(primary?.text ?? "", MIN_GUIDE_SOURCE_WORDS);
   const limitations: string[] = [];
 
-  if (!primary?.text) {
+  if (primaryIndex > 0) {
     limitations.push(
-      "The primary official page could not be extracted; do not invent current-specific facts, API names, parameters, version numbers, or prices.",
+      "The preferred official page could not be extracted with enough detail; the fact pack uses the first supplementary official source that passed the source-depth check.",
     );
   }
-  for (const source of fetched.slice(1)) {
-    if (!source.text) limitations.push("Supplementary official source could not be extracted: " + source.url);
+  if (!primary?.text) {
+    limitations.push(
+      "No official page met the minimum source-depth requirement; do not invent current-specific facts, API names, parameters, version numbers, or prices.",
+    );
+  }
+  for (const source of fetched) {
+    if (!source.text) limitations.push("Official source could not be extracted: " + source.url);
   }
 
   const verifiedText = [
     "Topic: " + topic.name,
     "Category: " + topic.category,
-    "Primary official URL: " + topic.officialUrl,
+    "Primary official URL: " + (primary?.url ?? topic.officialUrl),
     "Site description: " + topic.shortDescription,
     ...fetched.map((source, index) => {
-      const label = index === 0 ? "Primary" : "Supplementary";
+      const label = index === primaryIndex ? "Primary" : "Supplementary";
       return source.text
-        ? label + " official source (" + source.url + "):\\n" + source.text.slice(0, index === 0 ? MAX_OFFICIAL_TEXT : 3000)
+        ? label + " official source (" + source.url + "):\\n" + source.text.slice(0, index === primaryIndex ? MAX_OFFICIAL_TEXT : 3000)
         : "Official source unavailable (" + source.url + ")";
     }),
   ].join("\\n\\n");
@@ -62,8 +71,8 @@ export async function buildGuideFactPack(
     topicName: topic.name,
     topicId: topic.id,
     category: topic.category,
-    officialUrl: topic.officialUrl,
-    sourceUrls,
+    officialUrl: primary?.url ?? topic.officialUrl,
+    sourceUrls: fetched.filter((source) => Boolean(source.text)).map((source) => source.url),
     verifiedText,
     limitations,
     sourceReady: sourceAssessment.ready,

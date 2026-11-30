@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import type { PromptArticle, PromptReference } from "../types.ts";
-import { decideNewsCandidate, decidePromptArticle, evaluatePublishGate } from "./growth.ts";
+import { decideNewsCandidate, decidePromptArticle, evaluatePublishGate, scoreContentGap } from "./growth.ts";
 import { normalizePromptTags, validatePromptTags } from "./editorial.ts";
 import { validatePromptFrontmatter } from "./frontmatter.ts";
 import { assessSourceReadiness, isValidSourceUrl } from "./source.ts";
+import type { ContentGap } from "../../../content-gaps.ts";
 
 const existingPrompt: PromptReference = {
   slug: "debug-stack-trace",
@@ -87,4 +88,34 @@ test("publish gate evaluates actual guide overlap and internal-link count", () =
   };
   assert.equal(evaluatePublishGate(article, "source text", 0.2, 1, 0.12).valid, false);
   assert.equal(evaluatePublishGate(article, "source text", 0, 0, 0.12).valid, true);
+});
+
+
+function scoringGap(type: ContentGap["type"], affiliateOpportunity: ContentGap["affiliateOpportunity"]): ContentGap {
+  return {
+    topic: "ai-tools-extensions",
+    cluster: "AI Tool Reviews & Setup",
+    intent: "COMMERCIAL_ASSISTANCE",
+    priority: "P1",
+    type,
+    title: "A practical AI tool decision guide",
+    category: "tool-reviews",
+    shape: "pillar",
+    action: "CREATE",
+    sourceRequirement: "Official documentation and pricing",
+    affiliateOpportunity,
+    affiliateInfluenceOnPriority: "NONE",
+    status: "planned",
+    rationale: "Reader usefulness is independent from commission.",
+  };
+}
+
+test("tool reviews and cost guides receive practical-content scoring without affiliate bias", () => {
+  for (const type of ["tool-review", "cost-guide"] as const) {
+    const noAffiliate = scoreContentGap(scoringGap(type, "none"));
+    const affiliateAvailable = scoreContentGap(scoringGap(type, "strong"));
+    assert.equal(noAffiliate.total, affiliateAvailable.total);
+    assert.ok(noAffiliate.pillarSupport > 0);
+    assert.ok(noAffiliate.userUsefulness > 0);
+  }
 });

@@ -237,6 +237,14 @@ export type Category = {
 	url: string;
 };
 
+export const EDITORIAL_CATEGORY_ORDER = [
+	"How-To Guides",
+	"AI Tool Reviews",
+	"MCP & Integrations",
+	"AI Workflows",
+	"AI Costs & Pricing",
+] as const;
+
 export async function getCategoryList(): Promise<Category[]> {
 	const allBlogPosts = await getCollection<"posts">("posts", ({ data }) => {
 		return import.meta.env.PROD ? data.draft !== true : true;
@@ -272,6 +280,26 @@ export async function getCategoryList(): Promise<Category[]> {
 		});
 	}
 	return ret;
+}
+
+export async function getEditorialCategoryList(): Promise<Category[]> {
+	const existing = await getCategoryList();
+	const byName = new Map(existing.map((category) => [category.name, category]));
+	const preferred = EDITORIAL_CATEGORY_ORDER.map(
+		(name): Category =>
+			byName.get(name) ?? {
+				name,
+				count: 0,
+				url: getCategoryUrl(name),
+			},
+	);
+	const preferredNames = new Set<string>(EDITORIAL_CATEGORY_ORDER);
+	const legacy = existing.filter(
+		(category) =>
+			!preferredNames.has(category.name) && category.name !== "AI News",
+	);
+	const news = existing.filter((category) => category.name === "AI News");
+	return [...preferred, ...legacy, ...news];
 }
 
 /**

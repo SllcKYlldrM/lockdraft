@@ -1,8 +1,8 @@
 ---
 import type { CollectionEntry } from "astro:content";
 import PostCard from "@/components/layout/PostCard.astro";
-import { getCategoryList } from "@/utils/content-utils";
-import { getCategoryUrl, getPostUrlBySlug, url } from "@/utils/url-utils";
+import { getEditorialCategoryList } from "@/utils/content-utils";
+import { getPostUrlBySlug, url } from "@/utils/url-utils";
 
 interface Props {
 	featuredPost: CollectionEntry<"posts">;
@@ -10,25 +10,7 @@ interface Props {
 }
 
 const { featuredPost, promptCount } = Astro.props;
-const categories = await getCategoryList();
-const categoryNames = [
-	"How-To Guides",
-	"AI Tool Reviews",
-	"MCP & Integrations",
-	"AI Workflows",
-	"AI Costs & Pricing",
-];
-const categoryMap = new Map(
-	categories.map((category) => [category.name, category]),
-);
-const featuredCategories = categoryNames.map((name) => {
-	const category = categoryMap.get(name);
-	return {
-		name,
-		count: category?.count ?? 0,
-		url: category?.url ?? getCategoryUrl(name),
-	};
-});
+const featuredCategories = (await getEditorialCategoryList()).slice(0, 5);
 ---
 
 <div class="home-editorial-sections flex flex-col gap-6 md:gap-8">

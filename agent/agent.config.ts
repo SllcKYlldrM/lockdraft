@@ -87,7 +87,7 @@ export const limits = {
     "cost-guide": 2,
   },
   /** Higher-risk guides need extra review for commercial and workflow claims. */
-  deepReviewGuideTypes: ["comparison", "workflow-recipe", "tool-review", "cost-guide"] as const,
+  deepReviewGuideTypes: ["comparison", "workflow-recipe", "setup-guide", "use-case-workflow", "tool-review", "cost-guide"] as const,
   /** LLM call retry attempts (per model) on 429/404/5xx before falling back. */
   llmRetries: 3,
   /** Minimum characters a YouTube item's description needs before we'll

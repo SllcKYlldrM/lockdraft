@@ -17,7 +17,7 @@ export const announcementConfig: AnnouncementConfig = {
 		// 链接文本
 		text: "Explore practical guides",
 		// 链接 URL
-		url: "/archive/",
+		url: "/categories/",
 		// 内部链接
 		external: false,
 	},

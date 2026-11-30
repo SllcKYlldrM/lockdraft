@@ -41,13 +41,13 @@ export function scoreContentGap(
   signals: GrowthSignals = growthSignals,
 ): GrowthScore {
   const clusterGap = gap.priority === "P1" ? growthWeights.clusterGap : gap.priority === "P2" ? 20 : 10;
-  const pillarSupport = ["tutorial", "workflow-recipe", "setup-guide", "use-case-workflow", "cost-guide"].includes(gap.type)
+  const pillarSupport = ["tutorial", "workflow-recipe", "setup-guide", "use-case-workflow", "cost-guide", "tool-review"].includes(gap.type)
     ? growthWeights.pillarSupport
     : 12;
   const evergreenValue = gap.type === "comparison" || gap.type === "explainer"
     ? growthWeights.evergreenValue
     : 15;
-  const userUsefulness = /implementation|troubleshooting|workflow|evaluation/i.test(gap.intent)
+  const userUsefulness = /implementation|troubleshooting|workflow|evaluation|commercial_assistance/i.test(gap.intent)
     ? growthWeights.userUsefulness
     : 8;
   const sourceAvailability = signals.searchConsole.length > 0 || signals.ga4.length > 0

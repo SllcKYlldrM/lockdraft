@@ -159,7 +159,7 @@ Requirements:
 - For setup guides, list prerequisites, client/plan compatibility, local versus remote setup, verified commands/configuration, authentication, least-privilege permissions, first test, troubleshooting, and safe disconnect steps.
 - For MCP guides, distinguish MCP servers, current ChatGPT apps/connectors, and legacy Plugins. Verify client and plan availability. Explain what tools can read, create, edit, or delete, and cover prompt-injection and unintended-write risks.
 - For end-to-end workflows, map each stage to the tool required (research, planning, text, image/video/audio, editing, review, publishing). List inputs, outputs, handoffs, checkpoints, fallbacks, and the tools that are not replaced by an LLM.
-- For cost guides, include a pricing-check date, usage assumptions, input and output token calculations separately, and low/typical/high scenarios when evidence supports them. Show subscriptions, API usage, generation credits, editing, and infrastructure as separate costs. Never apply API token rates to a consumer subscription.
+- For cost guides, include a pricing-check date, usage assumptions, input and output token calculations separately, and low/typical/high scenarios when evidence supports them. Show subscriptions, API usage, generation credits, editing, and infrastructure as separate costs. Never apply API token rates to a consumer subscription. Distinguish model-token charges from tool subscriptions, MCP-server hosting, and third-party service fees; an MCP server does not automatically create a separate token charge.
 - Include a "What to read next" section using only published URLs from the supplied internal-link candidates. Do not invent links.
 - For YouTube and children-directed workflows, check the official audience designation, child-safety, rights, synthetic-media disclosure, and monetization policies.
 - Open with the practical result the reader will be able to achieve, then provide the workflow in ordered steps.
@@ -174,8 +174,7 @@ Requirements:
   config snippet, a workflow JSON fragment, or similar) when the topic
   supports it ÔÇö no purely abstract prose guides.
 - Use H2 (##) and H3 (###) headings; each heading's text must be unique.
-- Include a final "## Sources" section noting this is original analysis
-  and link to the official URL when available: ${factPack.officialUrl || "no official URL available"}.
+- Include a final "## Sources" section linking every successfully extracted official source supplied in the fact pack: ${factPack.sourceUrls.join(", ") || factPack.officialUrl || "no official URL available"}.
 - Preserve the source's terminology exactly. Do not turn a descriptive
   sentence into a new proper-noun feature, parameter, or product name.
 - If the source combines multiple features or concepts without a clear
