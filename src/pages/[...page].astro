@@ -1,4 +1,5 @@
 ---
+import type { CollectionEntry } from "astro:content";
 import type { GetStaticPaths } from "astro";
 import Pagination from "@/components/common/Pagination.astro";
 import PostPage from "@/components/layout/PostPage.astro";
@@ -10,10 +11,20 @@ import "@/styles/banner-home.css";
 import HomeEditorialSections from "@/components/pages/HomeEditorialSections.astro";
 import { getSortedPosts, getSortedPrompts } from "@/utils/content-utils";
 
-const FEATURED_SLUG = "prompt-engineering-basics";
+const isNewsPost = (post: CollectionEntry<"posts">): boolean =>
+	post.data.category?.trim().toLowerCase() === "ai news" ||
+	post.data.tags?.some((tag) => tag.trim().toLowerCase() === "ai-news") ===
+		true;
 
 export const getStaticPaths = (async ({ paginate }) => {
-	const allBlogPosts = await getSortedPosts();
+	// Astro isolates getStaticPaths, so its sorting helper must live inside this function.
+	const isNewsListingPost = (post: CollectionEntry<"posts">): boolean =>
+		post.data.category?.trim().toLowerCase() === "ai news" ||
+		post.data.tags?.some((tag) => tag.trim().toLowerCase() === "ai-news") ===
+			true;
+	const allBlogPosts = [...(await getSortedPosts())].sort(
+		(a, b) => Number(isNewsListingPost(a)) - Number(isNewsListingPost(b)),
+	);
 	// 使用配置中的文章数量
 	const pageSize = siteConfig.pagination.postsPerPage;
 	return paginate(allBlogPosts, { pageSize });
@@ -25,7 +36,7 @@ const { page } = Astro.props;
 const len = page.data.length;
 const isFirstPage = page.currentPage === 1;
 const featuredPost = isFirstPage
-	? (await getSortedPosts()).find((post) => post.id === FEATURED_SLUG)
+	? (page.data.find((post) => !isNewsPost(post)) ?? page.data[0])
 	: undefined;
 const promptCount = isFirstPage ? (await getSortedPrompts()).length : 0;
 
@@ -46,7 +57,7 @@ const heading =
   <section class="mt-6 md:mt-8" aria-labelledby={isFirstPage ? "latest-articles-heading" : undefined}>
     {isFirstPage && (
       <h2 id="latest-articles-heading" class="mb-3 text-2xl font-bold text-neutral-900 dark:text-neutral-100">
-        Latest Articles
+        Latest Guides & Tools
       </h2>
     )}
     <PostPage page={page} />
