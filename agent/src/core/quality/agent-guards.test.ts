@@ -5,6 +5,7 @@ import { decideNewsCandidate, decidePromptArticle, evaluatePublishGate, scoreCon
 import { normalizePromptTags, validatePromptTags } from "./editorial.ts";
 import { validatePromptFrontmatter } from "./frontmatter.ts";
 import { assessSourceReadiness, isValidSourceUrl } from "./source.ts";
+import { extractArticleTextFromBody } from "../article-fetcher.ts";
 import type { ContentGap } from "../../../content-gaps.ts";
 
 const existingPrompt: PromptReference = {
@@ -91,6 +92,21 @@ test("publish gate evaluates actual guide overlap and internal-link count", () =
 });
 
 
+test("source fetcher preserves official Markdown and plain-text documentation responses", () => {
+  const markdown = ["# Video generation", "", "Official instructions and supported options."].join(String.fromCharCode(10));
+  assert.equal(
+    extractArticleTextFromBody(markdown, "text/markdown; charset=utf-8", "https://docs.example.com/video.md"),
+    markdown,
+  );
+  assert.equal(
+    extractArticleTextFromBody("Plain official documentation.", "text/plain", "https://docs.example.com/guide.txt"),
+    "Plain official documentation.",
+  );
+  assert.equal(
+    extractArticleTextFromBody('{"message":"not a documentation text response"}', "application/json", "https://docs.example.com/data.json"),
+    undefined,
+  );
+});
 function scoringGap(type: ContentGap["type"], affiliateOpportunity: ContentGap["affiliateOpportunity"]): ContentGap {
   return {
     topic: "ai-tools-extensions",

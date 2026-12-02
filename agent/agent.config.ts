@@ -52,6 +52,8 @@ export const limits = {
    * republishing, while rejected sources use a temporary cooldown so they
    * can be reconsidered after a better run. */
   newsLookbackHours: 24 * 7,
+  /** Maximum ranked guide candidates considered in one run; publish at most one. */
+  maxGuideCandidatesPerRun: 2,
   /** Editor revise attempts before an article is rejected. */
   maxRevisions: 2,
   /** Hours before an editor-rejected source may be reconsidered. */

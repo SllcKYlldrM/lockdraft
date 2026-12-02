@@ -138,6 +138,24 @@ export async function writeGuideArticle(
   revisionIssues?: string[],
   internalLinks: InternalLinkCandidate[] = [],
 ): Promise<Article> {
+  const guideTypeEvidenceRules =
+    brief.guideType === "tool-review"
+      ? [
+          "TOOL-REVIEW FACT BOUNDARIES:",
+          "- Do not invent billing categories, usage meters, credits, hosting fees, audit-log features, data-export formats, location/history restrictions, rate limits, or plan entitlements.",
+          "- A missing price in the supplied sources is not evidence that a feature is free or paid. Write: Not stated in the official sources reviewed. Do not estimate.",
+          "- Only describe a permission, data flow, retention rule, or action as a product capability when the official source explicitly says so.",
+          "- Use one evidence table for documented capabilities and one decision table for clearly labeled editorial recommendations. Unknown cells must say Not stated in the official sources reviewed.",
+          "- Do not create a made-up JSON/API example. Include executable code only when the supplied official docs contain the relevant syntax; otherwise give numbered UI/workflow steps.",
+        ].join(String.fromCharCode(10))
+      : brief.guideType === "cost-guide"
+        ? [
+            "COST-GUIDE FACT BOUNDARIES:",
+            "- Use only published rates and billing rules present in the supplied official sources. Never invent credits, subscription tiers, token prices, infrastructure charges, or example vendor fees.",
+            "- If a cost component is not documented, label it Not stated in the official sources reviewed and exclude it from arithmetic.",
+            "- Mark any reader-entered values as illustrative assumptions, not current vendor prices. Show the formula and the source for each rate.",
+          ].join(String.fromCharCode(10))
+        : "";
   const prompt = `Write an original, in-depth ${brief.guideType} guide.
 
 Topic: ${topic?.name ?? brief.topic ?? "N/A"} (${topic?.shortDescription ?? ""})
@@ -149,11 +167,17 @@ Grounding fact pack (official/source-backed context):
 ${factPack.verifiedText}
 """
 Official source URLs:
-${factPack.sourceUrls.map((url) => "- " + url).join("\\n") || "- " + (factPack.officialUrl || "No official URL available")}
+${factPack.sourceUrls.map((url) => "- " + url).join(String.fromCharCode(10)) || "- " + (factPack.officialUrl || "No official URL available")}
 Limitations:
-${factPack.limitations.map((item) => `- ${item}`).join("\n") || "- No additional limitations."}
-${revisionIssues?.length ? `\nThe previous draft had these issues ÔÇö fix them:\n${revisionIssues.map((i) => `- ${i}`).join("\n")}\n` : ""}
+${factPack.limitations.map((item) => `- ${item}`).join(String.fromCharCode(10)) || "- No additional limitations."}
+${revisionIssues?.length ? `\nThe previous draft had these issues ÔÇö fix them:\n${revisionIssues.map((i) => `- ${i}`).join(String.fromCharCode(10))}\n` : ""}
 Requirements:
+${guideTypeEvidenceRules}
+- Treat the extracted official source text as the complete evidence set for current product-specific claims. Pretrained knowledge is not evidence for current features, prices, plan availability, permissions, limits, or product behavior.
+- Every exact product claim must be directly supported by a supplied official source. Link important factual sections to the source that supports them.
+- Absence of a fact from a source is not proof of the opposite. State that it is not specified in the sources reviewed, or omit it.
+- Do not turn a conceptual example into an alleged product/API schema. Label hypothetical examples clearly and avoid realistic field names that could be mistaken for official API contracts.
+- When revising, remove or materially rewrite every cited unsupported sentence, table row, or section. Do not defend it, replace it with a synonym, or add another unverified detail.
 - Make the guide answer a specific reader task. Avoid generic AI introductions and untestable claims.
 - For tool reviews, cover exact job, intended user, setup effort, supported plans/platforms, key features, limitations, permissions/data access, privacy/security, official price, alternatives, and who should not use it. State whether the assessment is documentation-based or hands-on.
 - For setup guides, list prerequisites, client/plan compatibility, local versus remote setup, verified commands/configuration, authentication, least-privilege permissions, first test, troubleshooting, and safe disconnect steps.
@@ -191,7 +215,7 @@ Requirements:
 - Include affiliate disclosure only when a real approved affiliate or paid-placement URL is supplied; never fabricate a partnership or tracked URL.
 
 Contextual internal-link candidates:
-${internalLinks.map((link) => `- ${link.title}: /posts/${link.slug}/`).join("\n") || "- none"}
+${internalLinks.map((link) => `- ${link.title}: /posts/${link.slug}/`).join(String.fromCharCode(10)) || "- none"}
 
 Respond with ONLY this JSON shape:
 {"title": "...", "description": "...(<=155 chars)", "tags": ["...", "..."], "body": "...(markdown, starting at the first ## heading)"}`;
