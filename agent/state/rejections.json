@@ -1,36 +1,3 @@
 {
-  "items": {
-    "rss:Hugging Face Blog:https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": {
-      "retryAfter": "2026-11-30T13:58:44.501Z",
-      "reason": "editor: The section referencing related context includes an unexplained boilerplate or brand remnant term ('LockDraft'): 'For related LockDraft context, see...'. Remove or correct this term."
-    },
-    "rss:Hugging Face Blog:https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga": {
-      "retryAfter": "2026-11-30T14:03:02.110Z",
-      "reason": "editor: The 'Caveats' section introduces unsupported claims regarding latency spikes during concurrent usage and separate handling for screen readers/logs, which are not present in the source material.; Editorial analysis must not invent new operational constraints or capabilities; remove these points or explicitly frame them as unverified speculation."
-    },
-    "github-release:openai/openai-python:v3.60.0": {
-      "retryAfter": "2026-11-30T22:55:17.840Z",
-      "reason": "source has only 61 usable words; needs at least 80 — skipped before writing"
-    },
-    "github-release:ollama/ollama:v0.40.19": {
-      "retryAfter": "2026-11-30T22:55:17.840Z",
-      "reason": "source has only 37 usable words; needs at least 80 — skipped before writing"
-    },
-    "github-release:langchain-ai/langchain:langchain-core==1.8.5": {
-      "retryAfter": "2026-11-30T22:55:17.840Z",
-      "reason": "source has only 46 usable words; needs at least 80 — skipped before writing"
-    },
-    "github-release:langchain-ai/langchain:langchain-anthropic==1.7.13": {
-      "retryAfter": "2026-11-30T22:55:17.840Z",
-      "reason": "source has only 29 usable words; needs at least 80 — skipped before writing"
-    },
-    "github-release:openai/openai-python:v3.59.0": {
-      "retryAfter": "2026-11-30T22:55:17.840Z",
-      "reason": "source has only 79 usable words; needs at least 80 — skipped before writing"
-    },
-    "github-release:openai/openai-python:v3.58.0": {
-      "retryAfter": "2026-11-30T22:55:17.840Z",
-      "reason": "source has only 30 usable words; needs at least 80 — skipped before writing"
-    }
-  }
+  "items": {}
 }
