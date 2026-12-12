@@ -120,6 +120,7 @@
     "rss:n8n Blog:6b084be7b557bc000182e3b5",
     "rss:n8n Blog:6b0ec847a353ec000163293f",
     "rss:n8n Blog:6b1037af278c5e0001afa464",
-    "rss:Hugging Face Blog:https://huggingface.co/blog/qwen4"
+    "rss:Hugging Face Blog:https://huggingface.co/blog/qwen4",
+    "rss:OpenAI:https://openai.com/index/introducing-gpt-6-3-astra"
   ]
 }
