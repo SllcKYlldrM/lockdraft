@@ -1,3 +1,12 @@
 {
-  "items": {}
+  "items": {
+    "github-release:anthropics/claude-code:v2.1.352": {
+      "retryAfter": "2026-12-19T15:14:29.877Z",
+      "reason": "editor: Unsourced prior version references: The 'Why it matters' section cites specific past releases (v2.1.325, v2.1.309, v2.1.295) and post links that do not appear in the source material.; Inaccurate feature detail: The article states `/code-review --stack` reviews branches stacked 'beneath' a branch, whereas the source material states it reviews a branch and 'those it is stacked on'.; Inaccurate parameter name/description: Under Telemetry and Diagnostics, the article mentions logging 'tool, skill, and plugin names', but the source explicitly specifies 'MCP, skill and plugin names'."
+    },
+    "github-release:anthropics/claude-code:v2.1.349": {
+      "retryAfter": "2026-12-19T15:20:58.337Z",
+      "reason": "frontmatter: title: Too big: expected string to have <=100 characters"
+    }
+  }
 }
