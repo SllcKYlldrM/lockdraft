@@ -126,6 +126,7 @@
     "rss:Google AI Blog:https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "rss:OpenAI:https://openai.com/index/introducing-gpt-live-1-2",
     "rss:OpenAI:https://openai.com/index/chatgpt-financial-services-updates",
-    "github-release:ollama/ollama:v0.40.26"
+    "github-release:ollama/ollama:v0.40.26",
+    "rss:Hugging Face Blog:https://huggingface.co/blog/agentic-resource-discovery"
   ]
 }
